@@ -1253,7 +1253,7 @@
   margin-top: 10px;
 }
 
-.desktop-welcome .work-cta { width: 100%; max-width: 520px; margin-top: 22px; display: flex; flex-direction: column; gap: 10px; }
+.desktop-welcome .work-cta { width: 100%; max-width: 520px; margin-top: 10px; display: flex; flex-direction: column; gap: 10px; }
 .desktop-welcome .work-cta-label { font-family: var(--mono-font); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #8B7E74; }
 .desktop-welcome .work-cta-row { display: flex; flex-wrap: wrap; gap: 14px; }
 .desktop-welcome .work-btn {
@@ -1263,6 +1263,14 @@
 }
 .desktop-welcome .work-btn.primary { background: var(--ink); color: var(--paper); }
 .desktop-welcome .work-btn:hover, .desktop-welcome .work-btn:focus-visible { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--ink); }
+
+/* side-by-side layout: both columns share one height, the panel centres its content */
+@media (min-width: 1025px) {
+  .desktop-welcome .start-screen-container { align-items: stretch; }
+  .desktop-welcome .start-left-col { justify-content: space-between; }
+  .desktop-welcome .start-right-col { justify-content: stretch; }
+  .desktop-welcome .start-right-col .start-panel { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+}
 
 .desktop-welcome .achievements-title {
   font-family: var(--pixel-font);
@@ -1721,6 +1729,14 @@ body.game-active .desktop-totoro {
 <span class="p-divider">|</span>
 <span class="p-brown">BA</span>
 </div>
+<!-- WORK LINKS: quick routes to the showcase and the full work index -->
+<div class="work-cta" aria-label="View my work">
+<div class="work-cta-label">Hiring? Start here</div>
+<div class="work-cta-row">
+<a class="work-btn primary" href="showcase.html">VIEW MY WORK &#8599;</a>
+<a class="work-btn" href="work.html">WORK INDEX &#8599;</a>
+</div>
+</div>
 <div class="section-block">
 <div class="section-label">Bit of</div>
 <div class="dotted-divider-line"></div>
@@ -1760,14 +1776,6 @@ body.game-active .desktop-totoro {
 <span class="marquee-item"><span class="p-brown font-pixel" style="font-weight:bold; ">4. Open Source Contributor</span> <span class="sep">|</span></span>
 </div>
 </div>
-</div>
-</div>
-<!-- WORK LINKS: quick routes to the showcase and the full work index -->
-<div class="work-cta" aria-label="View my work">
-<div class="work-cta-label">Hiring? Start here</div>
-<div class="work-cta-row">
-<a class="work-btn primary" href="showcase.html">VIEW MY WORK &#8599;</a>
-<a class="work-btn" href="work.html">WORK INDEX &#8599;</a>
 </div>
 </div>
 </div>
