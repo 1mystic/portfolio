@@ -729,7 +729,8 @@
         border-bottom-width: 2px;
       }
       .entrance-nav {
-        gap: 16px;
+        gap: 10px 16px;
+        flex-wrap: wrap;
       }
       .start-panel { 
         width: 95%; 
@@ -1252,6 +1253,17 @@
   margin-top: 10px;
 }
 
+.desktop-welcome .work-cta { width: 100%; max-width: 520px; margin-top: 22px; display: flex; flex-direction: column; gap: 10px; }
+.desktop-welcome .work-cta-label { font-family: var(--mono-font); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #8B7E74; }
+.desktop-welcome .work-cta-row { display: flex; flex-wrap: wrap; gap: 14px; }
+.desktop-welcome .work-btn {
+  font-family: var(--pixel-font); font-size: 11px; letter-spacing: 0.04em; text-decoration: none;
+  padding: 12px 16px; border: 2.5px solid var(--ink); border-radius: 8px; color: var(--ink); background: var(--paper);
+  box-shadow: 4px 4px 0 var(--ink); transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
+}
+.desktop-welcome .work-btn.primary { background: var(--ink); color: var(--paper); }
+.desktop-welcome .work-btn:hover, .desktop-welcome .work-btn:focus-visible { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--ink); }
+
 .desktop-welcome .achievements-title {
   font-family: var(--pixel-font);
   font-size: 22px;
@@ -1599,6 +1611,8 @@ body.game-active .desktop-totoro {
         <a href="fresh/blog.html">BLOGS</a>
         <a href="Atharv-Khare.pdf" target="_blank">RESUME PDF</a>
         <a href="socials.html">SOCIAL LINKS</a>
+        <a href="showcase.html">VIEW MY WORK</a>
+        <a href="work.html">WORK INDEX</a>
       </nav>
     </div>
 
@@ -1746,6 +1760,14 @@ body.game-active .desktop-totoro {
 <span class="marquee-item"><span class="p-brown font-pixel" style="font-weight:bold; ">4. Open Source Contributor</span> <span class="sep">|</span></span>
 </div>
 </div>
+</div>
+</div>
+<!-- WORK LINKS: quick routes to the showcase and the full work index -->
+<div class="work-cta" aria-label="View my work">
+<div class="work-cta-label">Hiring? Start here</div>
+<div class="work-cta-row">
+<a class="work-btn primary" href="showcase.html">VIEW MY WORK &#8599;</a>
+<a class="work-btn" href="work.html">WORK INDEX &#8599;</a>
 </div>
 </div>
 </div>
