@@ -1253,12 +1253,14 @@
   margin-top: 10px;
 }
 
-.desktop-welcome .work-cta-row { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 2px; margin-bottom: 14px; }
+.desktop-welcome .work-cta-row { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 2px; margin-bottom: 14px; font-size: 10px; }
 .desktop-welcome .work-btn {
-  font-family: var(--pixel-font); font-size: 10px; letter-spacing: 0.04em; text-decoration: none; line-height: 1;
-  padding: 9px 12px; border: 2px solid var(--ink); border-radius: 6px; color: #5c4f45; background: #ECE5DC; border-color: #8B7E74;
+  font-family: var(--pixel-font); font-size: 1em; letter-spacing: 0.04em; text-decoration: none; line-height: 1;
+  padding: 0.9em 1.15em; border: 2px solid var(--ink); border-radius: 6px; color: #5c4f45; background: #ECE5DC; border-color: #8B7E74;
   box-shadow: 3px 3px 0 #8B7E74; transition: transform 0.15s, box-shadow 0.15s;
 }
+.desktop-welcome .work-btn:first-child { color: #4a3f37; background: rgba(122, 108, 97, 0.16); border-color: #6b5e54; box-shadow: 3px 3px 0 #6b5e54; font-size: 1.1em; }
+.desktop-welcome .work-btn:first-child:hover, .desktop-welcome .work-btn:first-child:focus-visible { background: rgba(122, 108, 97, 0.26); }
 .desktop-welcome .work-btn + .work-btn { color: #6b625c; background: #F2EFEB; border-color: #A8A29E; box-shadow: 3px 3px 0 #A8A29E; }
 .desktop-welcome .work-btn:hover, .desktop-welcome .work-btn:focus-visible { transform: translate(2px, 2px); box-shadow: 1px 1px 0 currentColor; }
 
@@ -1268,6 +1270,13 @@
   .desktop-welcome .start-left-col { justify-content: center; }
   .desktop-welcome .start-right-col { justify-content: stretch; }
   .desktop-welcome .start-right-col .start-panel { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+}
+/* narrow laptops: give the run panel room so its buttons stay on one line, and shrink the corner Totoro */
+@media (min-width: 1025px) and (max-width: 1366px) { .desktop-totoro.br { width: 150px; height: 150px; } }
+@media (min-width: 1200px) and (max-width: 1366px) {
+  .desktop-welcome .start-screen-container { gap: 28px; }
+  .desktop-welcome .start-left-col { min-width: 0; }
+  .desktop-welcome .start-right-col { flex: 0 1 44%; max-width: 520px; min-width: 0; }
 }
 
 .desktop-welcome .achievements-title {
@@ -1504,13 +1513,14 @@
 
   .desktop-welcome .section-block { gap: 6px; margin-top: 0; }
 
-  .desktop-welcome .section-label { font-size: 15px; }
+  .desktop-welcome .section-label { font-size: clamp(14px, calc((100vw - 72px) / 38), 22px); }
+  .desktop-welcome .work-cta-row { font-size: clamp(8.5px, calc((100vw - 72px) / 46), 14px); gap: 10px; margin-bottom: 8px; }
 
   .desktop-welcome .dotted-divider-line { max-width: 100%; margin: 2px 0 8px; }
 
   .desktop-welcome .achievements-section { max-width: 100%; margin-top: 4px; gap: 10px; }
 
-  .desktop-welcome .achievements-title { font-size: 17px; }
+  .desktop-welcome .achievements-title { font-size: clamp(16px, calc((100vw - 72px) / 32), 26px); }
 
   .desktop-welcome .achievement-ticket-container { padding: 16px 0; margin-top: 0; }
 
