@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#121212">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="Recruiter brief for Atharv Khare, Data Scientist and AI engineer at IIT Madras: skills backed by shipped projects, awards, certifications and research, with every number linked to its source.">
+<meta name="description" content="Atharv Khare, Data Scientist and AI engineer at IIT Madras: skills backed by shipped projects, awards, certifications and research.">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Atharv Khare | Recruiter Brief">
+<meta property="og:title" content="Atharv Khare | Showcase">
 <meta property="og:description" content="Skills backed by shipped work, awards, certifications and research, in one page.">
 <meta property="og:image" content="https://atharvk.pages.dev/self.webp">
-<title>Atharv Khare | Recruiter Brief</title>
+<title>Atharv Khare | Showcase</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121212'/%3E%3Ccircle cx='24' cy='40' r='11' fill='%23f8f8f5'/%3E%3Crect x='32' y='14' width='20' height='20' rx='3' fill='%23f8f8f5' transform='rotate(18 42 24)'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,7 +38,10 @@
     --gutter: 24px;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; scroll-padding-top: 76px; scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, 0.3) transparent; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, 0.12) transparent; }
+  html:hover { scrollbar-color: rgba(255, 255, 255, 0.4) transparent; }
+  ::-webkit-scrollbar { width: 7px; height: 7px; } ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.12); border-radius: 99px; } :hover::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.4); }
   body {
     margin: 0; background: var(--bg); color: var(--white); font-family: var(--body);
     font-size: 13px; line-height: 1.7; letter-spacing: 0.01em; overflow-x: hidden; -webkit-font-smoothing: antialiased;
@@ -163,7 +166,7 @@
   /* ---------- sections ---------- */
   .section { padding-top: clamp(48px, 7vw, 88px); }
   .section + .section { margin-top: clamp(20px, 3vw, 36px); border-top: 2px dashed var(--line-soft); }
-  .section-head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: clamp(18px, 3vw, 40px); margin-bottom: 28px; }
+  .section-head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: clamp(18px, 3vw, 40px); margin-bottom: clamp(32px, 4vw, 48px); }
   .section-head h2 { margin: 6px 0 8px; font: 600 clamp(28px, 4vw, 46px) var(--display); letter-spacing: -0.03em; line-height: 1.05; }
   .section-head p { margin: 0; max-width: 620px; color: var(--muted); font-size: 12px; }
   .count-pill { font: 600 13px var(--display); letter-spacing: 0.08em; border: 1px solid #777; border-radius: 999px; padding: 4px 14px; white-space: nowrap; }
@@ -181,7 +184,7 @@
   .section:hover .icon-tri svg { transform: rotate(-8deg) scale(1.06); }
   .section:hover .icon-hex svg { transform: rotate(30deg); }
   @keyframes spin { to { transform: rotate(360deg); } }
-  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
   .chip {
     display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; cursor: pointer;
     border: 1px solid #777; border-radius: 8px; background: transparent; font-size: 11px;
@@ -192,9 +195,9 @@
   .chip[aria-pressed='true'] { background: #fff; border-color: #fff; color: #111; }
 
   /* ---------- skills ---------- */
-  .skills { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 18px; align-items: start; }
-  .domains { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 14px; }
-  .domain { border: 2px dashed #777; border-radius: var(--radius); padding: 16px 16px 12px; background: rgba(255, 255, 255, 0.015); transition: border-color 0.3s, background 0.3s; }
+  .skills { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); gap: 18px; align-items: stretch; }
+  .domains { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 18px; }
+  .domain { display: flex; flex-direction: column; border: 2px dashed #777; border-radius: var(--radius); padding: 16px 16px 12px; background: rgba(255, 255, 255, 0.015); transition: border-color 0.3s, background 0.3s; }
   .domain:hover { border-color: #bbb; }
   .domain-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
   .domain h3 { margin: 0; font: 600 18px var(--display); letter-spacing: -0.01em; }
@@ -207,15 +210,24 @@
   .skill:hover, .skill:focus-visible { background: rgba(255, 255, 255, 0.07); }
   .skill[aria-pressed='true'] { background: #fff; color: #111; }
   .skill[aria-pressed='true'] .bar-track { background: rgba(0, 0, 0, 0.15); }
+  .skill[aria-pressed='true'] { background: var(--pastel); }
   .skill[aria-pressed='true'] .bar-fill { background: #111; }
   .skill-name { font-size: 11.5px; }
   .skill-n { font: 600 12px var(--display); font-variant-numeric: tabular-nums; }
   .bar-track { grid-column: 1 / -1; height: 5px; border-radius: 99px; background: rgba(255, 255, 255, 0.1); overflow: hidden; }
-  .bar-fill { height: 100%; width: 0; border-radius: 99px; background: #fff; transition: width 1s var(--ease); }
+  .bar-fill { display: block; height: 100%; width: 0; border-radius: 99px; background: var(--pastel, #fff); transition: width 1s var(--ease); }
+  .domain:nth-child(1) { --pastel: #b8e0d2; } .domain:nth-child(2) { --pastel: #c9b8f0; } .domain:nth-child(3) { --pastel: #f6d5a8; }
+  .domain:nth-child(4) { --pastel: #a8d1f0; } .domain:nth-child(5) { --pastel: #f4b8c8; } .domain:nth-child(6) { --pastel: #d6e8a8; }
+  .domain h3::before { content: ''; display: inline-block; width: 9px; height: 9px; margin-right: 9px; border-radius: 50%; background: var(--pastel); vertical-align: 2px; }
   .evidence {
-    position: sticky; top: 84px; border: 2px solid var(--line); border-radius: var(--radius); padding: 18px; background: #161616;
-    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45); max-height: calc(100vh - 110px); overflow: auto;
+    position: relative; contain: size; min-height: 100%; border: 2px solid var(--line); border-radius: var(--radius); padding: 18px; background: #161616;
+    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45); overflow-y: auto;
   }
+  /* minimal scrollbars that only show while hovered */
+  .evidence, .menu-panel { scrollbar-width: thin; scrollbar-color: transparent transparent; transition: scrollbar-color 0.3s; }
+  .evidence:hover, .menu-panel:hover { scrollbar-color: rgba(255, 255, 255, 0.35) transparent; }
+  .evidence::-webkit-scrollbar { width: 6px; } .evidence::-webkit-scrollbar-track { background: transparent; }
+  .evidence::-webkit-scrollbar-thumb { background: transparent; border-radius: 99px; } .evidence:hover::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.35); }
   .evidence h3 { margin: 4px 0 4px; font: 600 22px var(--display); letter-spacing: -0.02em; }
   .evidence > p { margin: 0 0 14px; color: var(--muted); font-size: 11px; }
   .ev-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
@@ -229,7 +241,8 @@
   .ev-meta a:hover { text-decoration-color: #fff; color: #fff; }
 
   /* ---------- cards ---------- */
-  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 18px; }
+  .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  #cert-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .card {
     position: relative; display: flex; flex-direction: column; overflow: hidden;
     border: 2px dashed #777; border-radius: var(--radius); background: rgba(255, 255, 255, 0.015);
@@ -261,7 +274,7 @@
   .more-row { display: flex; justify-content: center; margin-top: 22px; }
 
   /* ---------- awards timeline ---------- */
-  .awards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 14px; }
+  .awards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
   .award {
     position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; align-items: start; padding: 16px 18px;
     border: 2px dashed #777; border-radius: var(--radius); background: rgba(255, 255, 255, 0.015);
@@ -284,7 +297,7 @@
   .proof-none { font-size: 10px; color: var(--dim); border: 1px dashed #555; border-radius: 999px; padding: 1px 9px; }
 
   /* ---------- education + research ---------- */
-  .edu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-bottom: 28px; }
+  .edu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-bottom: 32px; }
   .edu-card { position: relative; overflow: hidden; border: 2px solid var(--line); border-radius: var(--radius); padding: 22px; background: radial-gradient(ellipse at 90% 0%, #232323, #161616 60%); }
   .edu-card h3 { margin: 6px 0 4px; font: 600 clamp(20px, 2.2vw, 26px) var(--display); letter-spacing: -0.02em; line-height: 1.15; }
   .edu-card .sub { color: var(--muted); font-size: 11px; }
@@ -292,9 +305,10 @@
   .gpa b { font: 700 clamp(40px, 5vw, 58px) var(--display); letter-spacing: -0.03em; line-height: 1; }
   .gpa span { font-size: 11px; color: var(--muted); }
   .gpa-track { position: relative; height: 8px; margin-top: 12px; border-radius: 99px; background: rgba(255, 255, 255, 0.1); overflow: hidden; }
-  .gpa-fill { position: absolute; inset: 0 auto 0 0; width: 0; background: #fff; border-radius: 99px; transition: width 1.2s var(--ease); }
+  .gpa-fill { position: absolute; inset: 0 auto 0 0; width: 0; background: #c9b8f0; border-radius: 99px; transition: width 1.2s var(--ease); }
   .edu-card::after { content: ''; position: absolute; right: -26px; top: -26px; width: 110px; height: 110px; border: 3px solid rgba(255, 255, 255, 0.12); border-radius: 50%; }
-  .research { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 12px; }
+  .research { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  @media (min-width: 1081px) { .research > :last-child:nth-child(3n+1), .awards > :last-child:nth-child(3n+1) { grid-column: 1 / -1; } }
   .res { display: block; padding: 14px 16px; border: 1px dashed #666; border-radius: 12px; transition: border-color 0.2s, background 0.2s, transform 0.2s var(--ease); }
   a.res:hover { border-color: #fff; border-style: solid; background: rgba(255, 255, 255, 0.04); transform: translateY(-2px); }
   .res h4 { margin: 4px 0 4px; font: 600 16px var(--display); letter-spacing: -0.01em; line-height: 1.2; }
@@ -341,7 +355,9 @@
   @media (max-width: 1080px) {
     .proof { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .skills { grid-template-columns: 1fr; }
-    .evidence { position: relative; top: 0; max-height: none; }
+    .domains { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cards, #cert-cards, .awards, .research { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .evidence { contain: none; min-height: 0; max-height: 520px; }
   }
   @media (max-width: 900px) {
     .nav a.nav-link { display: none; }
@@ -355,6 +371,7 @@
     .icon-box::before { width: 64px; height: 52px; } .icon-box::after { width: 46px; height: 34px; }
     .edu { grid-template-columns: 1fr; }
   }
+  @media (max-width: 640px) { .domains, .cards, #cert-cards, .awards, .research { grid-template-columns: 1fr; } .domains { grid-auto-rows: auto; } }
   @media (max-width: 560px) {
     :root { --gutter: 12px; }
     body { font-size: 12px; }
@@ -404,7 +421,7 @@
 
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="Back to top"><span class="brand-mark"></span><span>ATHARV KHARE</span><span class="brand-sub">RECRUITER BRIEF</span></a>
+    <a class="brand" href="#top" aria-label="Back to top"><span class="brand-mark"></span><span>ATHARV KHARE</span><span class="brand-sub">SHOWCASE</span></a>
     <nav class="nav" aria-label="Main navigation">
       <a class="nav-link" href="#skills">Skills</a>
       <a class="nav-link" href="#work">Work</a>
@@ -440,12 +457,12 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="floaters" aria-hidden="true" id="floaters"><i class="f1"></i><i class="f2"></i><i class="f3"></i><i class="f4"></i></div>
       <div class="hero-text">
-        <div class="eyebrow">Recruiter brief &middot; <span data-year>2026</span></div>
+        <div class="eyebrow">Showcase &middot; <span data-year>2026</span></div>
         <h1 id="hero-title">Atharv Khare</h1>
         <p class="role" data-role>Data Scientist &amp; AI Engineer &middot; IIT Madras</p>
         <p class="pitch">I build machine learning and LLM systems end to end, from model experiments to deployed products.
           <strong data-pitch-proof>48 projects shipped, 35 of them live</strong>, a <strong data-pitch-kaggle>top 0.8% Kaggle finish</strong>
-          and a <strong data-pitch-cgpa>9.15 CGPA</strong> at IIT Madras. Every number on this page links back to its source.</p>
+          and a <strong data-pitch-cgpa>9.15 CGPA</strong> at IIT Madras.</p>
         <div class="ctas">
           <a class="btn-solid" href="Atharv-Khare.pdf" target="_blank" rel="noopener" data-cv>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
@@ -462,7 +479,7 @@
       </div>
       <figure class="portrait" style="margin:0">
         <div class="portrait-frame"><img src="self.webp" alt="Portrait of Atharv Khare" width="592" height="960" loading="eager" decoding="async"></div>
-        <figcaption class="portrait-tag">IIT MADRAS &middot; BS DATA SCIENCE</figcaption>
+        <figcaption class="portrait-tag">21 &middot; INDIA</figcaption>
       </figure>
     </section>
 
@@ -566,7 +583,7 @@
     <!-- 07 contact -->
     <section class="contact reveal" id="contact" aria-labelledby="contact-title">
       <div class="eyebrow">07 &middot; Contact</div>
-      <h2 id="contact-title">Let's talk about the role</h2>
+      <h2 id="contact-title">Let's work together</h2>
       <p>The résumé has the one-page summary; this page has the proof behind it. Email is the fastest way to reach me.</p>
       <div class="ctas">
         <button class="btn-solid" type="button" id="copy-mail">
@@ -574,7 +591,7 @@
           <span id="mail-text">atharvkhare18@gmail.com</span>
         </button>
         <a class="btn-line" href="Atharv-Khare.pdf" target="_blank" rel="noopener" data-cv>Résumé PDF &#8599;</a>
-        <button class="btn-line no-print" type="button" id="print-btn">Print this brief</button>
+        <button class="btn-line no-print" type="button" id="print-btn">Print this page</button>
       </div>
       <div class="socials" id="socials"></div>
     </section>
@@ -584,7 +601,7 @@
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-shapes" aria-hidden="true"><i></i><i></i><i></i></div>
-    <div class="footer-name">ATHARV KHARE &middot; RECRUITER BRIEF</div>
+    <div class="footer-name">ATHARV KHARE &middot; SHOWCASE</div>
     <div class="footer-links">
       <a href="/">Portfolio</a>
       <a href="work.html">Work Index</a>
