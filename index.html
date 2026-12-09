@@ -1253,21 +1253,19 @@
   margin-top: 10px;
 }
 
-.desktop-welcome .work-cta { width: 100%; max-width: 520px; margin-top: 10px; display: flex; flex-direction: column; gap: 10px; }
-.desktop-welcome .work-cta-label { font-family: var(--mono-font); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #8B7E74; }
-.desktop-welcome .work-cta-row { display: flex; flex-wrap: wrap; gap: 14px; }
+.desktop-welcome .work-cta-row { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 2px; }
 .desktop-welcome .work-btn {
-  font-family: var(--pixel-font); font-size: 11px; letter-spacing: 0.04em; text-decoration: none;
-  padding: 12px 16px; border: 2.5px solid var(--ink); border-radius: 8px; color: var(--ink); background: var(--paper);
-  box-shadow: 4px 4px 0 var(--ink); transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
+  font-family: var(--pixel-font); font-size: 10px; letter-spacing: 0.04em; text-decoration: none; line-height: 1;
+  padding: 9px 12px; border: 2px solid var(--ink); border-radius: 6px; color: var(--ink); background: var(--paper);
+  box-shadow: 3px 3px 0 var(--ink); transition: transform 0.15s, box-shadow 0.15s;
 }
 .desktop-welcome .work-btn.primary { background: var(--ink); color: var(--paper); }
-.desktop-welcome .work-btn:hover, .desktop-welcome .work-btn:focus-visible { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--ink); }
+.desktop-welcome .work-btn:hover, .desktop-welcome .work-btn:focus-visible { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
 
 /* side-by-side layout: both columns share one height, the panel centres its content */
 @media (min-width: 1025px) {
   .desktop-welcome .start-screen-container { align-items: stretch; }
-  .desktop-welcome .start-left-col { justify-content: space-between; }
+  .desktop-welcome .start-left-col { justify-content: center; }
   .desktop-welcome .start-right-col { justify-content: stretch; }
   .desktop-welcome .start-right-col .start-panel { flex: 1; display: flex; flex-direction: column; justify-content: center; }
 }
@@ -1730,8 +1728,9 @@ body.game-active .desktop-totoro {
 <span class="p-brown">BA</span>
 </div>
 <!-- WORK LINKS: quick routes to the showcase and the full work index -->
-<div class="work-cta" aria-label="View my work">
-<div class="work-cta-label">Hiring? Start here</div>
+<div class="section-block work-cta" aria-label="View my work">
+<div class="section-label">See my work</div>
+<div class="dotted-divider-line"></div>
 <div class="work-cta-row">
 <a class="work-btn primary" href="showcase.html">VIEW MY WORK &#8599;</a>
 <a class="work-btn" href="work.html">WORK INDEX &#8599;</a>
