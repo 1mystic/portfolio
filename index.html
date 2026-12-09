@@ -913,7 +913,7 @@
 
 .desktop-welcome .pixel-line.skills-header {
   white-space: nowrap;
-  margin-bottom: 3rem;
+  margin-bottom: 10px;
   font-size: 28px;
 }
 
@@ -1256,11 +1256,11 @@
 .desktop-welcome .work-cta-row { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 2px; }
 .desktop-welcome .work-btn {
   font-family: var(--pixel-font); font-size: 10px; letter-spacing: 0.04em; text-decoration: none; line-height: 1;
-  padding: 9px 12px; border: 2px solid var(--ink); border-radius: 6px; color: var(--ink); background: var(--paper);
-  box-shadow: 3px 3px 0 var(--ink); transition: transform 0.15s, box-shadow 0.15s;
+  padding: 9px 12px; border: 2px solid var(--ink); border-radius: 6px; color: var(--green-text); background: var(--green-pale); border-color: var(--green-border);
+  box-shadow: 3px 3px 0 var(--green-border); transition: transform 0.15s, box-shadow 0.15s;
 }
-.desktop-welcome .work-btn.primary { background: var(--ink); color: var(--paper); }
-.desktop-welcome .work-btn:hover, .desktop-welcome .work-btn:focus-visible { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+.desktop-welcome .work-btn + .work-btn { color: var(--blue-text); background: var(--blue-pale); border-color: var(--blue-border); box-shadow: 3px 3px 0 var(--blue-border); }
+.desktop-welcome .work-btn:hover, .desktop-welcome .work-btn:focus-visible { transform: translate(2px, 2px); box-shadow: 1px 1px 0 currentColor; }
 
 /* side-by-side layout: both columns share one height, the panel centres its content */
 @media (min-width: 1025px) {
