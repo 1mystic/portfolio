@@ -645,43 +645,26 @@
     'Bhopal Food Delivery : Geospatial Study': 'assets/work/bhopal-food-delivery-analysis.webp'
   };
   /* Live links missing from the data file, and second deployments of the same work. */
-  /* duplicate of ML Explorer Lab, which covers the same algorithms */
-  var HIDDEN = ['https://1mystic.github.io/ML-Algos/', 'https://atharvk.pages.dev/', 'https://www.atharvk.me', 'https://glideml.vercel.app', 'https://mindfluence.netlify.app'];
+  var HIDDEN = ['https://atharvk.pages.dev/', 'https://www.atharvk.me', 'https://glideml.vercel.app', 'https://mindfluence.netlify.app'];
   var LIVE_FIX = {
     'Comment Sentiment Classification': 'https://comment-classification-bs2t.onrender.com/'
   };
   var MIRRORS = {
-    'Mitra': { label: 'Mirror', url: 'https://mitra-gzl1.onrender.com/' },
-    'Tools in Data Science (TDS) Summary': { label: 'Mirror', url: 'https://1mystic.github.io/TDS-Summary/' },
-    'Machine Learning Practice (MLP) Notes': { label: 'Mirror', url: 'https://1mystic.github.io/mlp-summary/' }
+    'Mitra': { label: 'Mirror', url: 'https://mitra-gzl1.onrender.com/' }
   };
   /* Sites that are not in the data file yet. Add new work here (or to the data file). */
   var EXTRA_WORK = [
-    { kind: 'notes', title: 'AI Systems Academy', href: 'https://1mystic.github.io/Ai-Systems-Study/', label: 'Study course',
-      desc: 'Hands-on classroom for Forward Deployed Engineers and Backend Engineers for AI Systems: 101 micro-lessons with diagrams, simulators, production Python and labs.', tags: ['AI Systems', 'Backend', 'Labs'] },
-    { kind: 'notes', title: 'Deep Learning Notes', href: 'https://1mystic.github.io/Deep-Learning-Notes/', label: 'Study notes',
-      desc: 'Illustrated deep learning notes with derivations, solved examples and exam patterns.', tags: ['Deep Learning', 'Derivations', 'Exam prep'] },
-    { kind: 'notes', title: 'The Ops Grind', href: 'https://aiml-ops.pages.dev/', label: 'Interactive guide',
-      desc: 'Interactive guide to MLOps, LLMOps and AIOps for 2026-2027: export, serving, guardrails, deployment, monitoring and security, with animated labs, maths, code and interview chains.', tags: ['MLOps', 'LLMOps', 'AIOps'] },
     { kind: 'notes', title: 'Prompt Sources', href: 'https://prompt-sources.edgeone.dev/', label: 'Resource list',
       desc: 'A compiled list of AI and LLM prompt sources.', tags: ['Prompts', 'LLM', 'Resources'] },
     { kind: 'notes', title: 'TDS Collaboration Hub', href: 'https://tds-collab.vercel.app/', label: 'Course site',
       desc: 'Tools in Data Science T1 2026: collaborative assignment and project portal.', tags: ['TDS', 'IIT Madras', 'Collaboration'] },
-    { kind: 'notes', title: 'TDS Manual', href: 'https://tds-manual.vercel.app/', label: 'Course site',
-      desc: 'A manual for the Tools in Data Science course.', tags: ['TDS', 'IIT Madras', 'Reference'] },
     { kind: 'notes', title: 'Study Stack', href: 'https://study-stack-weld.vercel.app/', label: 'Study site',
       desc: '', tags: ['Study'] },
     { kind: 'notes', title: 'Pen: The Archive of Transience', href: 'https://1mystic.github.io/pen/', label: 'Digital garden',
       desc: 'Minimalist digital garden collecting simple essays, technical notes, ideas, and reflections on computer science and philosophy.', tags: ['Essays', 'Notes', 'Writing'] },
 
-    { kind: 'visuals', title: 'AI-LLM Lab', href: 'https://1mystic.github.io/AI-LLM/', label: 'Interactive lab',
-      desc: 'Interactive large-language-model lab: tokenisation, embeddings, transformers, attention variants, training, alignment, fine-tuning, inference, RAG, MCP and agents, each with an animated lab and a reference sheet.', tags: ['LLM', 'Transformers', 'RAG'] },
-    { kind: 'visuals', title: 'ML Explorer Lab', href: 'https://mlexplorer.pages.dev/', label: 'Interactive lab',
-      desc: 'Interactive machine-learning lab: every classic algorithm implemented from scratch in the browser, with animated step-by-step training, architecture diagrams and reference sheets.', tags: ['Machine Learning', 'Algorithms', 'From scratch'] },
     { kind: 'visuals', title: 'Search Studio', href: 'https://aisearchstudio.pages.dev/', label: 'Algorithm visualiser',
       desc: 'Free, open-source visual studio for AI search algorithms: BFS, DFS, A*, hill climbing, simulated annealing, genetic algorithms, ant colony, Minimax, Alpha-Beta and more, traced step by step.', tags: ['AI search', 'A*', 'Minimax'] },
-    { kind: 'visuals', title: 'DryRun', href: 'https://1mystic.github.io/DryRun/', label: 'Algorithm visualiser',
-      desc: 'Paste a LeetCode link and get a beginner and an optimized solution, an animated step-by-step trace, a memory trick and an Anki card. 200 curated problems across 8 role tracks.', tags: ['DSA', 'LeetCode', 'Animated trace'] },
     { kind: 'visuals', title: 'CS-LLN Inspector', href: 'https://1mystic.github.io/CS-LLN/', label: 'Research visual',
       desc: 'Interactive inspector for the Context-Shifting Log-Linear Network (CS-LLN).', tags: ['Research', 'Inspector', 'LLN'] },
     { kind: 'visuals', title: 'TDS Submission Explorer', href: 'https://tds-subs.netlify.app/', label: 'Analytics',
@@ -695,8 +678,6 @@
   /* Screenshots taken from the live sites (assets/work/<slug>.webp). */
   var SHOTS = [
     '2026-smartphone-insights',
-    'ai-llm-lab',
-    'ai-systems-academy',
     'askalot',
     'atharv-khare-personal-site',
     'augur',
@@ -708,11 +689,9 @@
     'comment-sentiment-classification',
     'cs-lln-inspector',
     'daily-data-science-feed',
-    'data-science-compendium',
     'datacamp-data-science-associate',
-    'deep-learning-notes',
+    'devml-library',
     'devloft',
-    'dryrun',
     'dynamic-programming-workshop',
     'edutubex',
     'family-paradox',
@@ -722,20 +701,16 @@
     'glideml',
     'iit-madras-merit-prize-certificate',
     'iitm-bs-data-science-syllabus',
-    'interactive-ml-algorithms',
     'kanha-student-house',
-    'machine-learning-practice-mlp-notes',
     'machine-learning-using-python',
     'machine-learning-workshop',
     'marktex',
     'mitra-dl-genai-capstone',
-    'ml-explorer-lab',
     'nayori',
     'nptel-distributed-systems-cloud-computing',
     'oracle-agentic-ai-certified-foundations',
     'pen-the-archive-of-transience',
     'prompt-sources',
-    'psycholectures-hub',
     'quorum',
     'romanjiclip',
     'search-studio',
@@ -744,12 +719,8 @@
     'study-stack',
     'tarang',
     'tds-collaboration-hub',
-    'tds-manual',
     'tds-submission-explorer',
     'terraheal',
-    'the-ops-grind',
-    'tools-in-data-science-tds-summary',
-    'transformer-models',
     'typestate',
     'zen-interview-garden'
   ];
@@ -866,12 +837,10 @@
     'Sentio': 1, 'Reflecta': 2, 'Episteme': 3, 'GitSyntropy': 4, 'Mitra': 5, 'Flipkart Gridlock': 6, 'Axiom Canvas': 7,
     'DominoML': 8, 'EcoView': 9, 'Plume': 10, 'Nayori': 11, 'Tarang': 12, 'Family Paradox': 13, 'Augur': 14,
     /* interactive visuals */
-    'ML Explorer Lab': 1, 'AI-LLM Lab': 2, 'Search Studio': 3, 'BayesInspector': 4, 'DryRun': 5,
-    'Bhopal Food Delivery Analysis': 6, 'Origami Simulator': 7,
+    'Search Studio': 1, 'BayesInspector': 2,
+    'Bhopal Food Delivery Analysis': 3, 'Origami Simulator': 4,
     /* study & notes */
-    'AI Systems Academy': 1, 'The Ops Grind': 2, 'Deep Learning Notes': 3, 'Data Science Compendium': 4,
-    'Full-Stack AI Engineer Guide': 5, 'Machine Learning Practice (MLP) Notes': 6, 'Tools in Data Science (TDS) Summary': 7,
-    'PsychoLectures Hub': 8, 'Applied AI Engineering Challenges': 9, 'Transformer Models': 10
+    'DevML Library': 1, 'Full-Stack AI Engineer Guide': 2, 'Applied AI Engineering Challenges': 3
   };
   function rankOf(it) { return RANK[it.title] || 999; }
 

@@ -1042,7 +1042,7 @@
         <!-- Left: Metric Display -->
         <div class="metric-big">
           <div class="metric-label">TOTAL WORK RECORDS</div>
-          <div class="metric-value" id="dispTotalRecords">56</div>
+          <div class="metric-value" id="dispTotalRecords">52</div>
           <div class="metric-sub">Data Science · IIT Madras</div>
           
           <div class="metric-controls">
@@ -1380,7 +1380,7 @@
       'GitHub': { slug: 'github', color: '#ffffff' },
     };
 
-    /* ─── COMPLETE CORPUS DATASET (56 Verified Records) ─── */
+    /* ─── COMPLETE CORPUS DATASET (52 Verified Records) ─── */
     const dataset = (window.PORTFOLIO_DATA && window.PORTFOLIO_DATA.getStreamDataset)
       ? window.PORTFOLIO_DATA.getStreamDataset()
       : [
@@ -1538,33 +1538,20 @@
         tags: ["IIT Madras", "CGPA 9.44", "Diploma", "Algorithms"] },
 
       // EDUCATIONAL CONTENT (9)
-      { title: "Interactive ML Algorithms", sub: "1mystic.github.io/ML-Algos", type: "edu", catLabel: "Edu Content", href: "https://1mystic.github.io/ML-Algos/", github: "https://github.com/1mystic",
-        desc: "Interactive web suite implementing classical Machine Learning algorithms in vanilla JS with visual parameter tuning.",
-        tags: ["ML", "JavaScript", "Interactive", "Algorithms"] },
+      { title: "DevML Library", sub: "devml-library.pages.dev", type: "edu", catLabel: "Edu Content", href: "https://devml-library.pages.dev/", desc: "One home for my study notes and interactive labs: 14 sites across AI and LLMs, ML and data science, IITM BS courses, coding interviews and psychology. Includes AI-LLM Lab, Transformer Atlas, AI Systems Academy, The Ops Grind, Neural Networks Lab, ML Explorer Lab, DS Compendium, Deep Learning Notes, MLP and TDS notes, DryRun and Cortex, with search across every note.", tags: ["Study Notes", "Interactive Labs", "AI/ML"] },
       { title: "Full-Stack AI Engineer Guide", sub: "daily-guide.pages.dev", type: "edu", catLabel: "Edu Content", href: "https://daily-guide.pages.dev/", github: "https://github.com/1mystic",
         desc: "Daily roadmap, skill matrix, and practical project guide for fresher Full-Stack AI Engineers mastering LLMs & RAG.",
         tags: ["AI Engineering", "Roadmap", "Full-Stack AI"] },
-      { title: "PsychoLectures Hub", sub: "1mystic.github.io/Psycho-lectures", type: "edu", catLabel: "Edu Content", href: "https://1mystic.github.io/Psycho-lectures/", github: "https://github.com/1mystic",
-        desc: "Curated resource repository and lecture notes spanning psychology, cognitive dynamics, and behavioral science.",
-        tags: ["Cognitive Science", "Psychology", "Resource Hub"] },
       { title: "Daily Data Science Feed", sub: "feed-daily.pages.dev", type: "edu", catLabel: "Edu Content", href: "https://feed-daily.pages.dev/", github: "https://github.com/1mystic",
         desc: "Automated daily feed aggregating research papers, data science updates, ML breakthroughs, and industry insights.",
         tags: ["Data Science", "Daily Feed", "Curated"] },
       { title: "IITM BS Data Science Syllabus", sub: "iitmbs-syllabus.pages.dev", type: "edu", catLabel: "Edu Content", href: "https://iitmbs-syllabus.pages.dev/", github: "https://github.com/1mystic",
         desc: "Interactive course directory, subject breakdown, and term roadmap for the IIT Madras BS Data Science program.",
         tags: ["IIT Madras", "Syllabus", "Education"] },
-      { title: "Tools in Data Science (TDS) Summary", sub: "tds-summary.pages.dev", type: "edu", catLabel: "Edu Content", href: "https://tds-summary.pages.dev/", github: "https://github.com/1mystic",
-        desc: "Print-ready summary notes covering essential data science tools, Unix shell CLI commands, Git, and data pipelines.",
-        tags: ["Data Science Tools", "Cheatsheet", "Print-Ready"] },
-      { title: "Machine Learning Practice (MLP) Notes", sub: "mlp-summary.pages.dev", type: "edu", catLabel: "Edu Content", href: "https://mlp-summary.pages.dev/#syllabus", github: "https://github.com/1mystic",
-        desc: "Print-ready reference notes covering scikit-learn models, hyperparameter tuning, cross-validation, and metrics.",
-        tags: ["Machine Learning", "scikit-learn", "Print-Ready"] },
       { title: "Applied AI Engineering Challenges", sub: "ai-challenges-by-1mystic.edgeone.app", type: "edu", catLabel: "Edu Content", href: "https://ai-challenges-by-1mystic.edgeone.app/", github: "https://github.com/1mystic",
         desc: "Practical hands-on coding challenges for mastering modern AI engineering, prompt design, vector search, and agents.",
         tags: ["AI Engineering", "Challenges", "Hands-On"] },
-      { title: "Data Science Compendium", sub: "data-science-compendium.vercel.app", type: "edu", catLabel: "Edu Content", href: "https://data-science-compendium.vercel.app/", github: "https://github.com/1mystic",
-        desc: "Data science interview mini notes, quick revision summaries, core statistical concepts, and ML fundamentals.",
-        tags: ["Data Science", "Interview", "Cheatsheet"] }
+
     ];
 
     /* ─── RENDERING & FILTER LOGIC ─── */

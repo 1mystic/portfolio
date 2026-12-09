@@ -39,10 +39,10 @@
   "cgpa": 9.15,
   "diplomaCgpa": 9.44,
   "deployedApps": 18,
-  "projectsShipped": 52,
+  "projectsShipped": 48,
   "hackathonWins": "3/8",
   "commitsPerYear": 847,
-  "verifiedRecords": 56,
+  "verifiedRecords": 52,
   "researchCount": 7,
   "blogsCount": 31,
   "certificatesCount": 12,
@@ -611,20 +611,18 @@
     "github": "https://github.com/1mystic/portfolio"
   },
   {
-    "title": "Interactive ML Algorithms",
-    "sub": "1mystic.github.io/ML-Algos",
-    "href": "https://1mystic.github.io/ML-Algos/",
-    "desc": "Interactive web suite implementing classical Machine Learning algorithms in vanilla JavaScript with real-time visual step-by-step parameter tuning and mathematical explanations.",
+    "title": "DevML Library",
+    "sub": "devml-library.pages.dev",
+    "href": "https://devml-library.pages.dev/",
+    "desc": "One home for my study notes and interactive labs: 14 sites across AI and LLMs, ML and data science, IITM BS courses, coding interviews and psychology. Includes AI-LLM Lab, Transformer Atlas, AI Systems Academy, The Ops Grind, Neural Networks Lab, ML Explorer Lab, DS Compendium, Deep Learning Notes, MLP and TDS notes, DryRun and Cortex, with search across every note.",
     "tags": [
-      "ML",
-      "JavaScript",
-      "Interactive",
-      "Algorithms"
+      "Study Notes",
+      "Interactive Labs",
+      "AI/ML"
     ],
     "featured": false,
     "cat": "edu",
-    "catLabel": "Education",
-    "github": "https://github.com/1mystic/ML-Algos"
+    "catLabel": "Education"
   },
   {
     "title": "Full-Stack AI Engineer Guide",
@@ -641,21 +639,6 @@
     "cat": "edu",
     "catLabel": "Education",
     "github": "https://github.com/1mystic/ai-engineer-guide"
-  },
-  {
-    "title": "PsychoLectures Hub",
-    "sub": "1mystic.github.io/Psycho-lectures",
-    "href": "https://1mystic.github.io/Psycho-lectures/",
-    "desc": "Curated resource repository and lecture notes spanning psychology, cognitive dynamics, and behavioral science specialization for tech builders.",
-    "tags": [
-      "Cognitive Science",
-      "Psychology",
-      "Resource Hub"
-    ],
-    "featured": false,
-    "cat": "edu",
-    "catLabel": "Education",
-    "github": "https://github.com/1mystic/Psycho-lectures"
   },
   {
     "title": "Daily Data Science Feed",
@@ -688,37 +671,6 @@
     "github": "https://github.com/1mystic/iitmbs-syllabus"
   },
   {
-    "title": "Tools in Data Science (TDS) Summary",
-    "sub": "tds-summary.pages.dev",
-    "href": "https://tds-summary.pages.dev/",
-    "desc": "Print-ready summary notes covering essential data science tools, Unix shell CLI commands, Git version control, and data pipeline fundamentals.",
-    "tags": [
-      "Data Science Tools",
-      "Cheatsheet",
-      "Print-Ready"
-    ],
-    "featured": false,
-    "cat": "edu",
-    "catLabel": "Education",
-    "github": "https://github.com/1mystic/tds-summary"
-  },
-  {
-    "title": "Machine Learning Practice (MLP) Notes",
-    "sub": "mlp-summary.pages.dev",
-    "href": "https://mlp-summary.pages.dev/#syllabus",
-    "desc": "Print-ready reference notes covering scikit-learn models, hyperparameter tuning, cross-validation, feature preprocessing, and evaluation metrics.",
-    "tags": [
-      "Machine Learning",
-      "scikit-learn",
-      "Notes",
-      "Print-Ready"
-    ],
-    "featured": false,
-    "cat": "edu",
-    "catLabel": "Education",
-    "github": "https://github.com/1mystic/mlp-notes"
-  },
-  {
     "title": "Applied AI Engineering Challenges",
     "sub": "ai-challenges-by-1mystic.edgeone.app",
     "href": "https://ai-challenges-by-1mystic.edgeone.app/",
@@ -732,22 +684,6 @@
     "cat": "edu",
     "catLabel": "Education",
     "github": "https://github.com/1mystic/ai-challenges"
-  },
-  {
-    "title": "Data Science Compendium",
-    "sub": "data-science-compendium.vercel.app",
-    "href": "https://data-science-compendium.vercel.app/",
-    "desc": "Data science interview mini notes, quick revision summaries, core statistical concepts, and machine learning fundamentals.",
-    "tags": [
-      "Data Science",
-      "Interview",
-      "Cheatsheet",
-      "Notes"
-    ],
-    "featured": false,
-    "cat": "edu",
-    "catLabel": "Education",
-    "github": "https://github.com/1mystic/data-science-compendium"
   },
   {
     "title": "Quorum",
@@ -1016,19 +952,17 @@
 
   var _eduRes    = [
   {
-    "title": "Interactive ML Algorithms",
-    "sub": "1mystic.github.io/ML-Algos",
-    "href": "https://1mystic.github.io/ML-Algos/",
+    "title": "DevML Library",
+    "sub": "devml-library.pages.dev",
+    "href": "https://devml-library.pages.dev/",
     "cat": "edu",
     "catLabel": "Education",
-    "desc": "Interactive web suite implementing classical Machine Learning algorithms in vanilla JavaScript with real-time visual step-by-step parameter tuning and mathematical explanations.",
+    "desc": "One home for my study notes and interactive labs: 14 sites across AI and LLMs, ML and data science, IITM BS courses, coding interviews and psychology. Includes AI-LLM Lab, Transformer Atlas, AI Systems Academy, The Ops Grind, Neural Networks Lab, ML Explorer Lab, DS Compendium, Deep Learning Notes, MLP and TDS notes, DryRun and Cortex, with search across every note.",
     "tags": [
-      "ML",
-      "JavaScript",
-      "Interactive",
-      "Algorithms"
-    ],
-    "github": "https://github.com/1mystic/ML-Algos"
+      "Study Notes",
+      "Interactive Labs",
+      "AI/ML"
+    ]
   },
   {
     "title": "Full-Stack AI Engineer Guide",
@@ -1044,20 +978,6 @@
       "Guide"
     ],
     "github": "https://github.com/1mystic/ai-engineer-guide"
-  },
-  {
-    "title": "PsychoLectures Hub",
-    "sub": "1mystic.github.io/Psycho-lectures",
-    "href": "https://1mystic.github.io/Psycho-lectures/",
-    "cat": "edu",
-    "catLabel": "Education",
-    "desc": "Curated resource repository and lecture notes spanning psychology, cognitive dynamics, and behavioral science specialization for tech builders.",
-    "tags": [
-      "Cognitive Science",
-      "Psychology",
-      "Resource Hub"
-    ],
-    "github": "https://github.com/1mystic/Psycho-lectures"
   },
   {
     "title": "Daily Data Science Feed",
@@ -1088,35 +1008,6 @@
     "github": "https://github.com/1mystic/iitmbs-syllabus"
   },
   {
-    "title": "Tools in Data Science (TDS) Summary",
-    "sub": "tds-summary.pages.dev",
-    "href": "https://tds-summary.pages.dev/",
-    "cat": "edu",
-    "catLabel": "Education",
-    "desc": "Print-ready summary notes covering essential data science tools, Unix shell CLI commands, Git version control, and data pipeline fundamentals.",
-    "tags": [
-      "Data Science Tools",
-      "Cheatsheet",
-      "Print-Ready"
-    ],
-    "github": "https://github.com/1mystic/tds-summary"
-  },
-  {
-    "title": "Machine Learning Practice (MLP) Notes",
-    "sub": "mlp-summary.pages.dev",
-    "href": "https://mlp-summary.pages.dev/#syllabus",
-    "cat": "edu",
-    "catLabel": "Education",
-    "desc": "Print-ready reference notes covering scikit-learn models, hyperparameter tuning, cross-validation, feature preprocessing, and evaluation metrics.",
-    "tags": [
-      "Machine Learning",
-      "scikit-learn",
-      "Notes",
-      "Print-Ready"
-    ],
-    "github": "https://github.com/1mystic/mlp-notes"
-  },
-  {
     "title": "Applied AI Engineering Challenges",
     "sub": "ai-challenges-by-1mystic.edgeone.app",
     "href": "https://ai-challenges-by-1mystic.edgeone.app/",
@@ -1129,37 +1020,6 @@
       "Hands-On"
     ],
     "github": "https://github.com/1mystic/ai-challenges"
-  },
-  {
-    "title": "Data Science Compendium",
-    "sub": "data-science-compendium.vercel.app",
-    "href": "https://data-science-compendium.vercel.app/",
-    "cat": "edu",
-    "catLabel": "Education",
-    "desc": "Data science interview mini notes, quick revision summaries, core statistical concepts, and machine learning fundamentals.",
-    "tags": [
-      "Data Science",
-      "Interview",
-      "Cheatsheet",
-      "Notes"
-    ],
-    "github": "https://github.com/1mystic/data-science-compendium"
-  },
-  {
-    "title": "Transformer Models",
-    "sub": "1mystic.github.io/Transformer-Models",
-    "href": "https://1mystic.github.io/Transformer-Models/",
-    "cat": "edu",
-    "catLabel": "Education",
-    "desc": "Visual atlas of 135 Transformer models, from the 2017 original to the open releases of 2026, each drawn block by block. Click any block for what it does, its maths and a worked example you can check by hand, with one toy input traced through every block. Covers decoder, encoder and encoder-decoder LLMs, vision, speech and world models, mixtures of experts and hybrid linear-attention designs.",
-    "tags": [
-      "Transformers",
-      "LLM architecture",
-      "Visual notes",
-      "Interactive"
-    ],
-    "featured": false,
-    "github": "https://github.com/1mystic/Transformer-Models"
   }
 ];
 
@@ -2684,17 +2544,16 @@
     ]
   },
   {
-    "title": "Interactive ML Algorithms",
-    "sub": "1mystic.github.io/ML-Algos",
-    "href": "https:",
+    "title": "DevML Library",
+    "sub": "devml-library.pages.dev",
+    "href": "https://devml-library.pages.dev/",
     "catLabel": "Edu Content",
-    "desc": "Interactive web suite implementing classical Machine Learning algorithms in vanilla JS with visual parameter tuning.",
+    "desc": "One home for my study notes and interactive labs: 14 sites across AI and LLMs, ML and data science, IITM BS courses, coding interviews and psychology. Includes AI-LLM Lab, Transformer Atlas, AI Systems Academy, The Ops Grind, Neural Networks Lab, ML Explorer Lab, DS Compendium, Deep Learning Notes, MLP and TDS notes, DryRun and Cortex, with search across every note.",
     "type": "edu",
     "tags": [
-      "ML",
-      "JavaScript",
-      "Interactive",
-      "Algorithms"
+      "Study Notes",
+      "Interactive Labs",
+      "AI/ML"
     ]
   },
   {
@@ -2708,19 +2567,6 @@
       "AI Engineering",
       "Roadmap",
       "Full-Stack AI"
-    ]
-  },
-  {
-    "title": "PsychoLectures Hub",
-    "sub": "1mystic.github.io/Psycho-lectures",
-    "href": "https:",
-    "catLabel": "Edu Content",
-    "desc": "Curated resource repository and lecture notes spanning psychology, cognitive dynamics, and behavioral science.",
-    "type": "edu",
-    "tags": [
-      "Cognitive Science",
-      "Psychology",
-      "Resource Hub"
     ]
   },
   {
@@ -2750,32 +2596,6 @@
     ]
   },
   {
-    "title": "Tools in Data Science (TDS) Summary",
-    "sub": "tds-summary.pages.dev",
-    "href": "https:",
-    "catLabel": "Edu Content",
-    "desc": "Print-ready summary notes covering essential data science tools, Unix shell CLI commands, Git, and data pipelines.",
-    "type": "edu",
-    "tags": [
-      "Data Science Tools",
-      "Cheatsheet",
-      "Print-Ready"
-    ]
-  },
-  {
-    "title": "Machine Learning Practice (MLP) Notes",
-    "sub": "mlp-summary.pages.dev",
-    "href": "https:",
-    "catLabel": "Edu Content",
-    "desc": "Print-ready reference notes covering scikit-learn models, hyperparameter tuning, cross-validation, and metrics.",
-    "type": "edu",
-    "tags": [
-      "Machine Learning",
-      "scikit-learn",
-      "Print-Ready"
-    ]
-  },
-  {
     "title": "Applied AI Engineering Challenges",
     "sub": "ai-challenges-by-1mystic.edgeone.app",
     "href": "https:",
@@ -2786,19 +2606,6 @@
       "AI Engineering",
       "Challenges",
       "Hands-On"
-    ]
-  },
-  {
-    "title": "Data Science Compendium",
-    "sub": "data-science-compendium.vercel.app",
-    "href": "https:",
-    "catLabel": "Edu Content",
-    "desc": "Data science interview mini notes, quick revision summaries, core statistical concepts, and ML fundamentals.",
-    "type": "edu",
-    "tags": [
-      "Data Science",
-      "Interview",
-      "Cheatsheet"
     ]
   }
 ];

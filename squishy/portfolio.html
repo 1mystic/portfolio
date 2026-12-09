@@ -938,7 +938,7 @@
         <div class="band-body">
           <div class="band-header">
             <span class="band-title">Projects</span>
-            <span class="band-count" data-count="projects">41 entries</span>
+            <span class="band-count" data-count="projects">48 entries</span>
           </div>
           <p class="band-desc">End-to-end engineering work spanning ML/AI systems, developer tooling, data science platforms, education apps, and web applications. From a visual ML pipeline builder to a keystroke dynamics platform: each project is a working deployment or open-source repository.</p>
           <div class="band-tags">
@@ -1070,7 +1070,7 @@
       <button class="filter-btn" data-filter="web">Web</button>
     </div>
     <div class="meta-bar">
-      <p class="item-count">Showing <span id="proj-count" data-count="projects">41</span> projects</p>
+      <p class="item-count">Showing <span id="proj-count" data-count="projects">48</span> projects</p>
     </div>
     <div class="grid" id="proj-grid"></div>
   </div>
@@ -1224,33 +1224,21 @@ const projects = (window.PORTFOLIO_DATA && window.PORTFOLIO_DATA.getProjects)
   { title:"Portfolio — atharvk.me", sub:"atharvk.me · 3 versions", href:"https://www.atharvk.me", github:"https://github.com/1mystic", cat:"web", catLabel:"Web App",
     desc:"Personal portfolio as Atharv Khare, IIT Madras BS Data Science (CGPA 9.01). Showcases projects, research, certifications, hackathon wins, a blog, and an origami gallery. Available in three versions across different stacks and domains.",
     tags:["React","Next.js","GitHub Pages","Vercel"] },
-  { title:"Interactive ML Algorithms", sub:"1mystic.github.io/ML-Algos", href:"https://1mystic.github.io/ML-Algos/", github:"https://github.com/1mystic", cat:"edu", catLabel:"Education",
-    desc:"Interactive web suite implementing classical Machine Learning algorithms in vanilla JavaScript with real-time visual step-by-step parameter tuning and mathematical explanations.",
-    tags:["ML","JavaScript","Interactive","Algorithms"] },
+  { title:"DevML Library", sub:"devml-library.pages.dev", href:"https://devml-library.pages.dev/", github:null, cat:"edu", catLabel:"Education",
+      desc:"One home for my study notes and interactive labs: 14 sites across AI and LLMs, ML and data science, IITM BS courses, coding interviews and psychology. Includes AI-LLM Lab, Transformer Atlas, AI Systems Academy, The Ops Grind, Neural Networks Lab, ML Explorer Lab, DS Compendium, Deep Learning Notes, MLP and TDS notes, DryRun and Cortex, with search across every note.",
+      tags:["Study Notes", "Interactive Labs", "AI/ML"] },
   { title:"Full-Stack AI Engineer Guide", sub:"daily-guide.pages.dev", href:"https://daily-guide.pages.dev/", github:"https://github.com/1mystic", cat:"edu", catLabel:"Education",
     desc:"Step-by-step daily roadmap, skill matrix, and practical project guide designed for fresher Full-Stack AI Engineers mastering LLMs, RAG, agent orchestration, and production serving.",
     tags:["AI Engineering","Roadmap","Full-Stack AI","Guide"] },
-  { title:"PsychoLectures Hub", sub:"1mystic.github.io/Psycho-lectures", href:"https://1mystic.github.io/Psycho-lectures/", github:"https://github.com/1mystic", cat:"edu", catLabel:"Education",
-    desc:"Curated resource repository and lecture notes spanning psychology, cognitive dynamics, and behavioral science specialization for tech builders.",
-    tags:["Cognitive Science","Psychology","Resource Hub"] },
   { title:"Daily Data Science Feed", sub:"feed-daily.pages.dev", href:"https://feed-daily.pages.dev/", github:"https://github.com/1mystic", cat:"edu", catLabel:"Education",
     desc:"Automated daily feed aggregating top research papers, data science updates, ML breakthroughs, and industry insights for practitioners.",
     tags:["Data Science","Daily Feed","Curated"] },
   { title:"IITM BS Data Science Syllabus", sub:"iitmbs-syllabus.pages.dev", href:"https://iitmbs-syllabus.pages.dev/", github:"https://github.com/1mystic", cat:"edu", catLabel:"Education",
     desc:"Interactive course directory, subject breakdown, and term roadmap for the IIT Madras Bachelor of Science in Data Science & Applications program.",
     tags:["IIT Madras","Syllabus","Education"] },
-  { title:"Tools in Data Science (TDS) Summary", sub:"tds-summary.pages.dev", href:"https://tds-summary.pages.dev/", github:"https://github.com/1mystic", cat:"edu", catLabel:"Education",
-    desc:"Print-ready summary notes covering essential data science tools, Unix shell CLI commands, Git version control, and data pipeline fundamentals.",
-    tags:["Data Science Tools","Cheatsheet","Print-Ready"] },
-  { title:"Machine Learning Practice (MLP) Notes", sub:"mlp-summary.pages.dev", href:"https://mlp-summary.pages.dev/#syllabus", github:"https://github.com/1mystic", cat:"edu", catLabel:"Education",
-    desc:"Print-ready reference notes covering scikit-learn models, hyperparameter tuning, cross-validation, feature preprocessing, and evaluation metrics.",
-    tags:["Machine Learning","scikit-learn","Notes","Print-Ready"] },
   { title:"Applied AI Engineering Challenges", sub:"ai-challenges-by-1mystic.edgeone.app", href:"https://ai-challenges-by-1mystic.edgeone.app/", github:"https://github.com/1mystic", cat:"edu", catLabel:"Education",
     desc:"Interactive collection of practical, hands-on coding challenges for mastering modern AI engineering, prompt design, vector search, and agentic workflows.",
     tags:["AI Engineering","Challenges","Hands-On"] },
-  { title:"Data Science Compendium", sub:"data-science-compendium.vercel.app", href:"https://data-science-compendium.vercel.app/", github:"https://github.com/1mystic", cat:"edu", catLabel:"Education",
-    desc:"Data science interview mini notes, quick revision summaries, core statistical concepts, and machine learning fundamentals.",
-    tags:["Data Science","Interview","Cheatsheet","Notes"] },
 ];
 
 const research = (window.PORTFOLIO_DATA && window.PORTFOLIO_DATA.getSquishyResearch)
