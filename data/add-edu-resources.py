@@ -67,8 +67,8 @@ educational_resources = [
     },
     {
         "title": "Applied AI Engineering Challenges",
-        "sub": "ai-challenges-by-1mystic.edgeone.app",
-        "href": "https://ai-challenges-by-1mystic.edgeone.app/",
+        "sub": "ai-challenges-by-1mystic-hoe46oe7rj.edgeone.app",
+        "href": "https://ai-challenges-by-1mystic-hoe46oe7rj.edgeone.app/",
         "cat": "edu",
         "catLabel": "Education",
         "desc": "Interactive collection of practical, hands-on coding challenges for mastering modern AI engineering, prompt design, vector search, and agentic workflows.",
