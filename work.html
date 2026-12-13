@@ -649,9 +649,7 @@
   var LIVE_FIX = {
     'Comment Sentiment Classification': 'https://comment-classification-bs2t.onrender.com/'
   };
-  var MIRRORS = {
-    'Mitra': { label: 'Mirror', url: 'https://mitra-gzl1.onrender.com/' }
-  };
+  var MIRRORS = {};
   /* Sites that are not in the data file yet. Add new work here (or to the data file). */
   var EXTRA_WORK = [
     { kind: 'notes', title: 'Prompt Sources', href: 'https://prompt-sources.edgeone.dev/', label: 'Resource list',
@@ -670,7 +668,7 @@
     { kind: 'visuals', title: 'TDS Submission Explorer', href: 'https://tds-subs.netlify.app/', label: 'Analytics',
       desc: 'Submission explorer and analytics for Tools in Data Science.', tags: ['TDS', 'Analytics', 'Dashboard'] },
 
-    { kind: 'projects', title: 'Mitra: DL & GenAI Capstone', href: 'https://1mystic.github.io/mitra-capstone-project-DLGenAI/', label: 'Capstone',
+    { kind: 'projects', title: 'Mitra: DL & GenAI Capstone', href: 'https://github.com/1mystic/Mitra', label: 'Capstone',
       desc: 'Mitra as a personal AI mastery roadmap for 2026, built as a Deep Learning and Generative AI course project.', tags: ['Capstone', 'GenAI', 'Roadmap'] },
     { kind: 'projects', title: '2026 Smartphone Insights', href: 'https://sites.google.com/view/2026-smartphone-insights/', label: 'Analysis site',
       desc: '', tags: ['Analysis', 'Smartphones'] },
@@ -721,8 +719,7 @@
     'tds-collaboration-hub',
     'tds-submission-explorer',
     'terraheal',
-    'typestate',
-    'zen-interview-garden'
+    'typestate'
   ];
   function slug(t) { return String(t).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
 

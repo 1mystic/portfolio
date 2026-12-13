@@ -188,7 +188,7 @@
     "cat": "ml-ai",
     "catLabel": "ML / AI",
     "img": "assets/projects/mitra.webp",
-    "github": "https://github.com/1mystic/mitra"
+    "github": "https://github.com/1mystic/Mitra"
   },
   {
     "title": "BayesInspector",
@@ -371,7 +371,7 @@
     "title": "Aura-Delhi",
     "sub": "AI Air Quality Platform",
     "href": null,
-    "github": "https://github.com/1mystic/aura-delhi",
+    "github": "https://github.com/1mystic/Delhi-Pollution-Dash-SIH",
     "desc": "Comprehensive air quality monitoring and forecasting platform for the Delhi-NCR region. Features a Next.js policy dashboard, Flutter citizen app, PyTorch ML engine for source identification, Prefect data pipeline, and TimescaleDB : deployed on GCP with Kubernetes.",
     "tags": [
       "Next.js",
@@ -495,14 +495,13 @@
     ],
     "featured": false,
     "cat": "ml-ai",
-    "catLabel": "ML / AI",
-    "github": "https://github.com/1mystic/glideml"
+    "catLabel": "ML / AI"
   },
   {
     "title": "WikiViz",
     "sub": "AI Studio app",
     "href": null,
-    "github": "https://github.com/1mystic/wikiviz",
+    "github": "https://github.com/1mystic/wikiviser",
     "desc": "Interactive visual explorer for Wikipedia content augmented with Gemini AI. Visualizes timelines and statistics extracted from Wikipedia data, with AI-generated summaries and contextual insights. Built with Vite, React, and TypeScript.",
     "tags": [
       "Gemini API",
@@ -637,8 +636,7 @@
     ],
     "featured": false,
     "cat": "edu",
-    "catLabel": "Education",
-    "github": "https://github.com/1mystic/ai-engineer-guide"
+    "catLabel": "Education"
   },
   {
     "title": "Daily Data Science Feed",
@@ -652,8 +650,7 @@
     ],
     "featured": false,
     "cat": "edu",
-    "catLabel": "Education",
-    "github": "https://github.com/1mystic/daily-ds-feed"
+    "catLabel": "Education"
   },
   {
     "title": "IITM BS Data Science Syllabus",
@@ -667,8 +664,7 @@
     ],
     "featured": false,
     "cat": "edu",
-    "catLabel": "Education",
-    "github": "https://github.com/1mystic/iitmbs-syllabus"
+    "catLabel": "Education"
   },
   {
     "title": "Applied AI Engineering Challenges",
@@ -682,8 +678,7 @@
     ],
     "featured": false,
     "cat": "edu",
-    "catLabel": "Education",
-    "github": "https://github.com/1mystic/ai-challenges"
+    "catLabel": "Education"
   },
   {
     "title": "Quorum",
@@ -755,20 +750,6 @@
       "Realtime",
       "Multiplayer",
       "Game"
-    ],
-    "cat": "web",
-    "catLabel": "Web App"
-  },
-  {
-    "title": "Zen Interview Garden",
-    "sub": "zenroom-4e951.web.app",
-    "href": "https://zenroom-4e951.web.app/",
-    "desc": "91-day interview preparation planner with real-time progress tracking and Firestore sync.",
-    "tags": [
-      "Firebase",
-      "Firestore",
-      "Interview prep",
-      "Tracker"
     ],
     "cat": "web",
     "catLabel": "Web App"
@@ -976,8 +957,7 @@
       "Roadmap",
       "Full-Stack AI",
       "Guide"
-    ],
-    "github": "https://github.com/1mystic/ai-engineer-guide"
+    ]
   },
   {
     "title": "Daily Data Science Feed",
@@ -990,8 +970,7 @@
       "Data Science",
       "Daily Feed",
       "Curated"
-    ],
-    "github": "https://github.com/1mystic/daily-ds-feed"
+    ]
   },
   {
     "title": "IITM BS Data Science Syllabus",
@@ -1004,8 +983,7 @@
       "IIT Madras",
       "Syllabus",
       "Education"
-    ],
-    "github": "https://github.com/1mystic/iitmbs-syllabus"
+    ]
   },
   {
     "title": "Applied AI Engineering Challenges",
@@ -1018,8 +996,7 @@
       "AI Engineering",
       "Challenges",
       "Hands-On"
-    ],
-    "github": "https://github.com/1mystic/ai-challenges"
+    ]
   }
 ];
 
@@ -1989,7 +1966,7 @@
       "Vector Memory",
       "Full-Stack AI"
     ],
-    "github": "https://github.com/1mystic/mitra"
+    "github": "https://github.com/1mystic/Mitra"
   },
   {
     "title": "Flipkart Gridlock",
