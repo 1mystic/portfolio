@@ -48,7 +48,7 @@ project_urls = {
     "IITM BS Data Science Syllabus": {"href": "https://iitmbs-syllabus.pages.dev/", "github": "https://github.com/1mystic"},
     "Tools in Data Science (TDS) Summary": {"href": "https://tds-summary.pages.dev/", "github": "https://github.com/1mystic"},
     "Machine Learning Practice (MLP) Notes": {"href": "https://mlp-summary.pages.dev/#syllabus", "github": "https://github.com/1mystic"},
-    "Applied AI Engineering Challenges": {"href": "https://ai-challenges-by-1mystic-hoe46oe7rj.edgeone.app/", "github": "https://github.com/1mystic"},
+    "Applied AI Engineering Challenges": {"href": "https://devml-library.pages.dev/sites/ai-challenges/", "github": "https://github.com/1mystic"},
     "Data Science Compendium": {"href": "https://data-science-compendium.vercel.app/", "github": "https://github.com/1mystic"},
 }
 
@@ -106,7 +106,7 @@ edures_urls = {
     "IITM BS Data Science Syllabus": {"href": "https://iitmbs-syllabus.pages.dev/", "github": "https://github.com/1mystic"},
     "Tools in Data Science (TDS) Summary": {"href": "https://tds-summary.pages.dev/", "github": "https://github.com/1mystic"},
     "Machine Learning Practice (MLP) Notes": {"href": "https://mlp-summary.pages.dev/#syllabus", "github": "https://github.com/1mystic"},
-    "Applied AI Engineering Challenges": {"href": "https://ai-challenges-by-1mystic-hoe46oe7rj.edgeone.app/", "github": "https://github.com/1mystic"},
+    "Applied AI Engineering Challenges": {"href": "https://devml-library.pages.dev/sites/ai-challenges/", "github": "https://github.com/1mystic"},
     "Data Science Compendium": {"href": "https://data-science-compendium.vercel.app/", "github": "https://github.com/1mystic"},
 }
 

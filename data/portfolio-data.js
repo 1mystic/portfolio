@@ -668,9 +668,9 @@
   },
   {
     "title": "Applied AI Engineering Challenges",
-    "sub": "ai-challenges-by-1mystic-hoe46oe7rj.edgeone.app",
-    "href": "https://ai-challenges-by-1mystic-hoe46oe7rj.edgeone.app/",
-    "desc": "Interactive collection of practical, hands-on coding challenges for mastering modern AI engineering, prompt design, vector search, and agentic workflows.",
+    "sub": "devml-library.pages.dev/sites/ai-challenges",
+    "href": "https://devml-library.pages.dev/sites/ai-challenges/",
+    "desc": "24 hands-on AI engineering challenges for 2027: RAG, evals, agents and MCP, fine-tuning, serving, security, LLMOps and voice, plus 12 domain problems, each with steps, deliverables and a scored self-check.",
     "tags": [
       "AI Engineering",
       "Challenges",
@@ -987,11 +987,11 @@
   },
   {
     "title": "Applied AI Engineering Challenges",
-    "sub": "ai-challenges-by-1mystic-hoe46oe7rj.edgeone.app",
-    "href": "https://ai-challenges-by-1mystic-hoe46oe7rj.edgeone.app/",
+    "sub": "devml-library.pages.dev/sites/ai-challenges",
+    "href": "https://devml-library.pages.dev/sites/ai-challenges/",
     "cat": "edu",
     "catLabel": "Education",
-    "desc": "Interactive collection of practical, hands-on coding challenges for mastering modern AI engineering, prompt design, vector search, and agentic workflows.",
+    "desc": "24 hands-on AI engineering challenges for 2027: RAG, evals, agents and MCP, fine-tuning, serving, security, LLMOps and voice, plus 12 domain problems, each with steps, deliverables and a scored self-check.",
     "tags": [
       "AI Engineering",
       "Challenges",
@@ -1358,7 +1358,7 @@
   {
     "title": "Pen: Simple Write-ups",
     "sub": "1mystic.github.io/pen",
-    "href": "https:",
+    "href": "https://1mystic.github.io/pen/",
     "desc": "Minimalist digital garden collecting simple essays, technical notes, ideas, and reflections on computer science and philosophy.",
     "tags": [
       "Essays",
@@ -2536,7 +2536,7 @@
   {
     "title": "Full-Stack AI Engineer Guide",
     "sub": "daily-guide.pages.dev",
-    "href": "https:",
+    "href": "https://daily-guide.pages.dev/",
     "catLabel": "Edu Content",
     "desc": "Daily roadmap, skill matrix, and practical project guide for fresher Full-Stack AI Engineers mastering LLMs & RAG.",
     "type": "edu",
@@ -2549,7 +2549,7 @@
   {
     "title": "Daily Data Science Feed",
     "sub": "feed-daily.pages.dev",
-    "href": "https:",
+    "href": "https://feed-daily.pages.dev/",
     "catLabel": "Edu Content",
     "desc": "Automated daily feed aggregating research papers, data science updates, ML breakthroughs, and industry insights.",
     "type": "edu",
@@ -2562,7 +2562,7 @@
   {
     "title": "IITM BS Data Science Syllabus",
     "sub": "iitmbs-syllabus.pages.dev",
-    "href": "https:",
+    "href": "https://iitmbs-syllabus.pages.dev/",
     "catLabel": "Edu Content",
     "desc": "Interactive course directory, subject breakdown, and term roadmap for the IIT Madras BS Data Science program.",
     "type": "edu",
@@ -2574,10 +2574,10 @@
   },
   {
     "title": "Applied AI Engineering Challenges",
-    "sub": "ai-challenges-by-1mystic-hoe46oe7rj.edgeone.app",
-    "href": "https:",
+    "sub": "devml-library.pages.dev/sites/ai-challenges",
+    "href": "https://devml-library.pages.dev/sites/ai-challenges/",
     "catLabel": "Edu Content",
-    "desc": "Practical hands-on coding challenges for mastering modern AI engineering, prompt design, vector search, and agents.",
+    "desc": "24 hands-on AI engineering challenges for 2027: RAG, evals, agents and MCP, fine-tuning, serving, security, LLMOps and voice, plus 12 domain problems, each with steps, deliverables and a scored self-check.",
     "type": "edu",
     "tags": [
       "AI Engineering",
