@@ -129,7 +129,7 @@
     "cat": "ml-ai",
     "catLabel": "ML / AI",
     "img": "assets/projects/git-sync.webp",
-    "github": "https://github.com/1mystic/git-syntropy"
+    "github": "https://github.com/1mystic/GitSyntropy"
   },
   {
     "title": "Comment Sentiment Classification",
@@ -168,7 +168,7 @@
     "cat": "platform",
     "catLabel": "Platform",
     "img": "assets/projects/ecoview.webp",
-    "github": "https://github.com/1mystic/ecoview"
+    "github": "https://github.com/1mystic/Eco-View"
   },
   {
     "title": "Mitra",
@@ -207,7 +207,7 @@
     "cat": "ml-ai",
     "catLabel": "ML / AI",
     "img": "assets/projects/Bayes-inspector.webp",
-    "github": "https://github.com/1mystic/bayes-inspector"
+    "github": "https://github.com/1mystic/BayesianInspector"
   },
   {
     "title": "Axiom Canvas",
@@ -280,7 +280,7 @@
     "cat": "ml-ai",
     "catLabel": "ML / AI",
     "img": "assets/projects/domino-ml.webp",
-    "github": "https://github.com/1mystic/domino-ml"
+    "github": "https://github.com/1mystic/Domino_ML"
   },
   {
     "title": "Clearview Eco",
@@ -296,7 +296,7 @@
     "featured": false,
     "cat": "platform",
     "catLabel": "Platform",
-    "github": "https://github.com/1mystic/clearview-eco"
+    "github": "https://github.com/1mystic/ClearView"
   },
   {
     "title": "SOHOS ED",
@@ -404,7 +404,7 @@
     "title": "Transformer: Text-to-Emoji",
     "sub": "GitHub project",
     "href": null,
-    "github": "https://github.com/1mystic/text-to-emoji",
+    "github": "https://github.com/1mystic/Emojifier--Simple-Transformer",
     "desc": "From-scratch PyTorch implementation of the full encoder-decoder Transformer architecture for translating text phrases to emojis. Includes multi-head attention, sinusoidal positional encoding, AdamW training, greedy decoding, and attention weight visualization.",
     "tags": [
       "PyTorch",
@@ -446,13 +446,13 @@
     "featured": false,
     "cat": "data-science",
     "catLabel": "Data Science",
-    "github": "https://github.com/1mystic/bhopal-food-delivery"
+    "github": "https://github.com/1mystic/bhopal-food-delivery-analysis"
   },
   {
     "title": "Whiz.it",
     "sub": "GitHub project",
     "href": null,
-    "github": "https://github.com/1mystic/whizit",
+    "github": "https://github.com/1mystic/whiz.it",
     "desc": "Full-stack quiz platform with AI-powered answer feedback (Gemini), score history, bookmarks, leaderboard, and admin RBAC panel. Features Celery and Redis for async tasks : daily reminder emails, monthly activity reports, and downloadable PDF report generation.",
     "tags": [
       "Vue 3",
@@ -469,7 +469,7 @@
     "title": "Qwix.it",
     "sub": "GitHub project",
     "href": null,
-    "github": "https://github.com/1mystic/qwix",
+    "github": "https://github.com/1mystic/Qwix.it-app",
     "desc": "Multi-role household service marketplace connecting customers, professionals, and admins. Customers book and review services; professionals manage packages and requests; admins oversee the platform with RBAC. Built with Flask, Bootstrap, and payment integration.",
     "tags": [
       "Flask",
@@ -566,7 +566,7 @@
     "title": "Origami Simulator",
     "sub": "GitHub project",
     "href": null,
-    "github": "https://github.com/1mystic/origami-simulator",
+    "github": "https://github.com/1mystic/Origami_Simulator",
     "desc": "Interactive 3D origami simulator with physics-based aerodynamics. Import OBJ/GLTF models, fold step-by-step, and simulate realistic wind, gravity, and air density on folded models. Includes a crease pattern editor, pre-loaded model library, and live simulation stats.",
     "tags": [
       "Three.js",
@@ -592,12 +592,12 @@
     "featured": false,
     "cat": "web",
     "catLabel": "Web App",
-    "github": "https://github.com/1mystic/kanha-student-house"
+    "github": "https://github.com/1mystic/Kanha-iitmbs"
   },
   {
-    "title": "Portfolio : atharvk.me",
-    "sub": "atharvk.me · 3 versions",
-    "href": "https://www.atharvk.me",
+    "title": "Portfolio : atharvk.pages.dev",
+    "sub": "atharvk.pages.dev · 3 versions",
+    "href": "https://atharvk.pages.dev/",
     "desc": "Personal portfolio as Atharv Khare, IIT Madras BS Data Science (CGPA 9.01). Showcases projects, research, certifications, hackathon wins, a blog, and an origami gallery. Available in three versions across different stacks and domains.",
     "tags": [
       "React",
@@ -833,8 +833,8 @@
   },
   {
     "title": "Augur",
-    "sub": "auger-chess.vercel.app",
-    "href": "https://auger-chess.vercel.app/",
+    "sub": "augur-chess.vercel.app",
+    "href": "https://augur-chess.vercel.app/",
     "desc": "Reads a chess position from a screenshot in under a second using a from-scratch 400 KB vision model, then analyses it with Stockfish. Fully offline.",
     "tags": [
       "Computer vision",
@@ -1624,7 +1624,7 @@
   {
     "title": "Python Programming",
     "sub": "IIT Madras",
-    "href": "https://drive.google.com/file/d/192zatB1EimlnHuJyFu7wcGbvb4QMrDSa/view",
+    "href": "https://drive.google.com/file/d/192zatB1EimlnHuJyFu7vcGbvb4QMrDSa/view",
     "desc": "Foundational Python programming certificate covering data types, control flow, functions, object-oriented programming, file I/O, and standard libraries.",
     "tags": [
       "Python",
@@ -1940,7 +1940,7 @@
       "Astro",
       "TypeScript"
     ],
-    "github": "https://github.com/1mystic/git-syntropy"
+    "github": "https://github.com/1mystic/GitSyntropy"
   },
   {
     "title": "Comment Sentiment Classification",
@@ -1973,7 +1973,7 @@
       "Gemini AI",
       "ONNX"
     ],
-    "github": "https://github.com/1mystic/ecoview"
+    "github": "https://github.com/1mystic/Eco-View"
   },
   {
     "title": "Mitra",
@@ -2020,7 +2020,7 @@
       "Vite",
       "Naive Bayes"
     ],
-    "github": "https://github.com/1mystic/bayes-inspector"
+    "github": "https://github.com/1mystic/BayesianInspector"
   },
   {
     "title": "Axiom Canvas",
@@ -2065,7 +2065,7 @@
       "Drag & Drop",
       "MathJax"
     ],
-    "github": "https://github.com/1mystic/domino-ml"
+    "github": "https://github.com/1mystic/Domino_ML"
   },
   {
     "title": "SOHOS ED",
@@ -2153,7 +2153,7 @@
       "Vedic Astrology",
       "Optimization"
     ],
-    "github": "https://github.com/1mystic/git-syntropy"
+    "github": "https://github.com/1mystic/GitSyntropy"
   },
   {
     "title": "Bhopal Food Delivery Geospatial Study",
