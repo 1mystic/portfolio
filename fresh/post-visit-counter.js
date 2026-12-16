@@ -1,7 +1,7 @@
 // Per-post read counter for fresh/posts/*.html
 // Primary backend: same-origin Cloudflare Pages Function (/api/visit?slug=).
 // Fallback: public Abacus counter (CORS-enabled, no key needed).
-// Counts once per browser session per post so reloads don't inflate reads.
+// Counts every page load/reload.
 
 (function () {
   var ABACUS_NS = "atharvk-pages-dev";
@@ -29,11 +29,11 @@
       .slice(0, 80);
   }
 
-  async function primary(slug, hit) {
+  async function primary(slug) {
     try {
       var res = await fetch(
         "/api/visit?slug=" + encodeURIComponent(slug),
-        { method: hit ? "POST" : "GET", cache: "no-store" }
+        { method: "POST", cache: "no-store" }
       );
       if (!res.ok) return null;
       var data = await res.json();
@@ -43,10 +43,10 @@
     }
   }
 
-  async function abacus(slug, hit) {
+  async function abacus(slug) {
     try {
       var res = await fetch(
-        ABACUS + (hit ? "/hit/" : "/get/") + ABACUS_NS + "/post-" + slug,
+        ABACUS + "/hit/" + ABACUS_NS + "/post-" + slug,
         { cache: "no-store" }
       );
       if (!res.ok) return null;
@@ -64,22 +64,17 @@
     var slug = currentSlug();
     if (!slug) return;
 
-    var flag = "read-hit:" + slug;
-    var already = null;
-    try {
-      already = sessionStorage.getItem(flag);
-    } catch (e) {}
+    var reads = await primary(slug);
+    if (reads === null) reads = await abacus(slug);
 
-    var reads = null;
-    if (!already) {
-      reads = await primary(slug, true);
-      if (reads === null) reads = await abacus(slug, true);
+    if (reads !== null) {
+      // Cache briefly so returning to blog.html isn't masked by KV's ~60s propagation delay.
       try {
-        sessionStorage.setItem(flag, "1");
+        sessionStorage.setItem(
+          "read-latest:" + slug,
+          JSON.stringify({ v: reads, ts: Date.now() })
+        );
       } catch (e) {}
-    } else {
-      reads = await primary(slug, false);
-      if (reads === null) reads = await abacus(slug, false);
     }
 
     counter.textContent =

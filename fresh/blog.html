@@ -395,8 +395,21 @@
         if (!slugs.length) return;
 
         const store = (counts) => {
+          const now = Date.now();
           Object.entries(counts).forEach(([k, v]) => {
-            if (typeof v === 'number' && isFinite(v) && v >= 0) readsMap[k] = v;
+            if (typeof v === 'number' && isFinite(v) && v >= 0) {
+              let val = v;
+              try {
+                const raw = sessionStorage.getItem('read-latest:' + k);
+                if (raw) {
+                  const cached = JSON.parse(raw);
+                  if (cached && typeof cached.v === 'number' && (now - cached.ts) < 90000) {
+                    val = Math.max(val, cached.v);
+                  }
+                }
+              } catch (e) {}
+              readsMap[k] = val;
+            }
           });
           paintReads();
           buildSortMenu(); // enables "Most read" once counts exist
@@ -431,14 +444,13 @@
         }
       }
 
-      // Silent site-visit ping (once per session, never increments reads).
-      (function recordSiteVisit() {
+      // Site-visit ping on every load/reload (never increments post reads).
+      (async function recordSiteVisit() {
         try {
-          if (sessionStorage.getItem('site-visit-hit')) return;
-          fetch('/api/visit', { method: 'POST', cache: 'no-store' })
-            .catch(() => fetch('https://abacus.jasoncameron.dev/hit/atharvk-pages-dev/site-visits', { cache: 'no-store' }).catch(() => {}))
-            .finally(() => { try { sessionStorage.setItem('site-visit-hit', '1'); } catch (e) {} });
+          const res = await fetch('/api/visit', { method: 'POST', cache: 'no-store' });
+          if (res.ok) return;
         } catch (e) {}
+        fetch('https://abacus.jasoncameron.dev/hit/atharvk-pages-dev/site-visits', { cache: 'no-store' }).catch(() => {});
       })();
 
       function init() {
@@ -448,6 +460,11 @@
         update();
         loadReadCounts();
       }
+
+      // Refresh read counts when returning via browser back/forward cache.
+      window.addEventListener('pageshow', (e) => {
+        if (e.persisted) loadReadCounts();
+      });
 
       if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', init);
