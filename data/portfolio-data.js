@@ -22,7 +22,7 @@
   "location": "Bhopal, India",
   "timezone": "UTC+05:30",
   "email": "atharvkhare18@gmail.com",
-  "resumePdf": "Atharv-Khare.pdf",
+  "resumePdf": "Atharv-Khare-Resume.pdf",
   "socials": {
     "github": "https://github.com/1mystic",
     "linkedin": "https://linkedin.com/in/atharvkhare/",
