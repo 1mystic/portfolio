@@ -25,23 +25,23 @@ This directory is the **canonical single source of truth** for Atharv Khare's pe
   - `PORTFOLIO_DATA.profile`
 
 - **`asset-manifest.json`**:
-  Master registry indexing 131 assets across `geo-images/`, `projects/`, `fresh/assets/`, `fresh/cert/`, and root files. Categorizes projects, decorations, origami, certificates, documents, audio, brand/avatars, and blog media.
+  Master registry indexing 131 assets across `assets/`, `fresh/assets/`, and the resume PDF in the root. Categorizes projects, decorations, origami, certificates, documents, audio, brand/avatars, and blog media.
 
 ## How Portfolio Variants Use This Data
 
 | Portfolio Variant | Entry File | Path Prefix (`basePath`) | Data Consumed |
 | :--- | :--- | :--- | :--- |
-| **Profile (Kinetic)** | `profile.html` | `""` (root) | `projects`, `research`, `blogs`, `certificates`, `education`, `achievements` |
-| **Minimal** | `minimal/portfolio.html` | `"../"` | `projects`, `research`, `blogs`, `certificates`, `education`, `achievements` |
-| **Squishy** | `squishy/portfolio.html` | `"../"` | `projects`, `squishyResearch` (research + edu), `blogs`, `certificates`, `education`, `achievements` |
-| **Stream & Stack** | `stream.html` | `""` (root) | `streamDataset` (56 verified records), `techIconMap` |
-| **Dev-Profile** | `dev-profile/portfolio.html` | `"../"` | Featured projects, stats, work ships, certs, edu, origami |
+| **Profile (Kinetic)** | `variants/profile/index.html` | `"../../"` | `projects`, `research`, `blogs`, `certificates`, `education`, `achievements` |
+| **Minimal** | `variants/minimal/index.html` | `"../../"` | `projects`, `research`, `blogs`, `certificates`, `education`, `achievements` |
+| **Squishy** | `variants/squishy/index.html` | `"../../"` | `projects`, `squishyResearch` (research + edu), `blogs`, `certificates`, `education`, `achievements` |
+| **Stream & Stack** | `variants/stream/index.html` | `"../../"` | `streamDataset` (56 verified records), `techIconMap` |
+| **Dev-Profile** | `variants/dev-profile/index.html` | `"../../"` | Featured projects, stats, work ships, certs, edu, origami |
 | **Fresh Blog** | `fresh/blog.html` | `"../"` | 21 essays, tutorials, and poetry in `fresh/posts/` |
 
 ## Updating Content
 
 To add a new project, paper, certificate, or blog:
 1. Update `data/portfolio-data.json` with the new entry.
-2. Update `data/portfolio-data.js` (or regenerate via the generator script in `data/`).
+2. Update `data/portfolio-data.js` by running `python3 data/update-data.py` from the repo root (older one-off fix scripts are in `data/scripts/`).
 3. All connected portfolio variants will automatically reflect the update upon refresh!
 

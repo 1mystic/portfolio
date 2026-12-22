@@ -47,15 +47,15 @@ project_categories = {
 
 # Also add img fields where needed
 project_images = {
-    "Reflecta": "projects/reflecta.webp",
-    "Plume": "projects/plume-web.webp",
-    "Mitra": "projects/mitra.webp",
-    "Episteme": "projects/episteme.webp",
-    "Sentio": "projects/sentio.webp",
-    "EcoView": "projects/ecoview.webp",
-    "GitSyntropy": "projects/git-sync.webp",
-    "Flipkart Gridlock": "projects/gridlock.webp",
-    "BayesInspector": "projects/Bayes-inspector.webp",
+    "Reflecta": "assets/projects/reflecta.webp",
+    "Plume": "assets/projects/plume-web.webp",
+    "Mitra": "assets/projects/mitra.webp",
+    "Episteme": "assets/projects/episteme.webp",
+    "Sentio": "assets/projects/sentio.webp",
+    "EcoView": "assets/projects/ecoview.webp",
+    "GitSyntropy": "assets/projects/git-sync.webp",
+    "Flipkart Gridlock": "assets/projects/gridlock.webp",
+    "BayesInspector": "assets/projects/Bayes-inspector.webp",
 }
 
 # Load the JSON

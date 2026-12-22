@@ -140,8 +140,9 @@ js = f"""\
       return prefixImg(_origami, bp);
     }},
 
-    getStreamDataset: function() {{
-      return _stream;
+    getStreamDataset: function(opts) {{
+      var bp = (opts && opts.basePath != null) ? opts.basePath : '';
+      return prefixHref(_stream, bp);
     }}
   }};
 }});

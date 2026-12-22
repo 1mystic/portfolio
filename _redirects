@@ -1,0 +1,24 @@
+# Old addresses -> new locations (Cloudflare Pages). GitHub Pages uses 404.html for the same job.
+/profile /variants/profile/ 301
+/profile.html /variants/profile/ 301
+/stream /variants/stream/ 301
+/stream.html /variants/stream/ 301
+/showcase /variants/showcase/ 301
+/showcase.html /variants/showcase/ 301
+/minimal/portfolio /variants/minimal/ 301
+/minimal/portfolio.html /variants/minimal/ 301
+/squishy/portfolio /variants/squishy/ 301
+/squishy/portfolio.html /variants/squishy/ 301
+/squishy/preloader /variants/squishy/preloader 301
+/squishy/preloader.html /variants/squishy/preloader 301
+/dev-profile/portfolio /variants/dev-profile/ 301
+/dev-profile/portfolio.html /variants/dev-profile/ 301
+/projects/sentio.webp /assets/projects/sentio-alt.webp 301
+/projects/* /assets/projects/:splat 301
+/geo-images/* /assets/decor/:splat 301
+/self.webp /assets/images/self.webp 301
+/totoro.webp /assets/images/totoro.webp 301
+/digital-yoda.webp /assets/images/digital-yoda.webp 301
+/avatar-dots.svg /assets/images/avatar-dots.svg 301
+/yoda_bw.webp /assets/images/yoda_bw.webp 301
+/visit-counter.js /assets/js/visit-counter.js 301

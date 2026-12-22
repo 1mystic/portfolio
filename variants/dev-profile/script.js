@@ -111,7 +111,7 @@ musicBtn.addEventListener('click', () => {
   musicBtn.style.color = playing ? 'var(--amber)' : 'var(--lume)';
   
   if (!bgAudio) {
-    bgAudio = new Audio('../fresh/assets/bgsong.opus');
+    bgAudio = new Audio('../../fresh/assets/bgsong.opus');
     bgAudio.loop = true;
   }
   

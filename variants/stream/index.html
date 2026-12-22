@@ -1031,7 +1031,7 @@
 <body>
 
   <!-- Hidden Background Music Element (lo-fi ambient track) -->
-  <audio id="bgAudio" src="fresh/assets/bgsong.opus" loop preload="none"></audio>
+  <audio id="bgAudio" src="../../fresh/assets/bgsong.opus" loop preload="none"></audio>
 
   <main class="container">
 
@@ -1093,7 +1093,7 @@
         <!-- Right: Dot Matrix Avatar Portrait -->
         <div class="vector-logo-block">
           <div class="avatar-portrait-wrap">
-            <img src="avatar-dots.svg" alt="Atharv Khare" class="avatar-portrait" width="72" height="72">
+            <img src="../../assets/images/avatar-dots.svg" alt="Atharv Khare" class="avatar-portrait" width="72" height="72">
           </div>
           <div class="logo-name">Atharv Khare</div>
           <div class="logo-sub">AI &amp; Data Science</div>
@@ -1333,8 +1333,8 @@
         <a href="https://www.linkedin.com/in/atharv-khare-8991a2280/" target="_blank" rel="noopener noreferrer"><span class="bracket">[l]</span>inkedin</a>
         <a href="mailto:atharvkhare25@gmail.com"><span class="bracket">[e]</span>mail</a>
         <a href="https://www.kaggle.com/atharvkhare" target="_blank" rel="noopener noreferrer"><span class="bracket">[k]</span>aggle</a>
-        <a href="socials.html"><span class="bracket">[s]</span>ocials</a>
-        <a href="/"><span class="bracket">[h]</span>ome</a>
+        <a href="../../socials.html"><span class="bracket">[s]</span>ocials</a>
+        <a href="../../index.html"><span class="bracket">[h]</span>ome</a>
       </div>
       <div>
         <span style="color:var(--text-dim); font-weight:700;">« engine done — 28.10 tok/s »</span>
@@ -1342,7 +1342,7 @@
     </div>
   </footer>
 
-  <script src="data/portfolio-data.js"></script>
+  <script src="../../data/portfolio-data.js"></script>
   <script>
     /* ─── OFFICIAL TECH ICON SLUGS & COLORS ─── */
     const techIconMap = (window.PORTFOLIO_DATA && window.PORTFOLIO_DATA.techIconMap)
@@ -1382,7 +1382,7 @@
 
     /* ─── COMPLETE CORPUS DATASET (52 Verified Records) ─── */
     const dataset = (window.PORTFOLIO_DATA && window.PORTFOLIO_DATA.getStreamDataset)
-      ? window.PORTFOLIO_DATA.getStreamDataset()
+      ? window.PORTFOLIO_DATA.getStreamDataset({ basePath: '../../' })
       : [
       // PROJECTS (14)
       { title: "Sentio", sub: "sentio-go.vercel.app", type: "project", catLabel: "Project", href: "https://sentio-go.vercel.app/", github: "https://github.com/1mystic/Sentio",
@@ -1452,25 +1452,25 @@
       { title: "Pen — Simple Write-ups", sub: "1mystic.github.io/pen", type: "article", catLabel: "Essay", href: "https://1mystic.github.io/pen/",
         desc: "Minimalist digital garden collecting simple essays, technical notes, ideas, and reflections on computer science and philosophy.",
         tags: ["Essays", "Writing", "Digital Garden"] },
-      { title: "Reflection on This World", sub: "Philosophical Essay", type: "article", catLabel: "Essay", href: "fresh/posts/reflection-on-this-world.html",
+      { title: "Reflection on This World", sub: "Philosophical Essay", type: "article", catLabel: "Essay", href: "../../fresh/posts/reflection-on-this-world.html",
         desc: "Deep philosophical analysis of modern societal hyper-convenience, capitalism, metric obsession, and loss of collective wisdom.",
         tags: ["Social Commentary", "Philosophy"] },
-      { title: "Understanding Attention Mechanisms", sub: "Technical Walkthrough", type: "article", catLabel: "Tutorial", href: "fresh/posts/attention-mechanisms.html",
+      { title: "Understanding Attention Mechanisms", sub: "Technical Walkthrough", type: "article", catLabel: "Tutorial", href: "../../fresh/posts/attention-mechanisms.html",
         desc: "Detailed walkthrough of self-attention in Transformers — from mathematical formulation of scaled dot-product attention to multi-head PyTorch implementation.",
         tags: ["Transformers", "NLP", "PyTorch", "Deep Learning"] },
-      { title: "Building Pipelines with DominoML", sub: "Project Spotlight", type: "article", catLabel: "Tutorial", href: "fresh/posts/domino-ml-pipelines.html",
+      { title: "Building Pipelines with DominoML", sub: "Project Spotlight", type: "article", catLabel: "Tutorial", href: "../../fresh/posts/domino-ml-pipelines.html",
         desc: "Guide to constructing end-to-end machine learning pipelines using DominoML's node-based visual interface.",
         tags: ["ML Pipelines", "Flask", "DominoML", "Tutorial"] },
-      { title: "Geospatial Analysis with GeoPandas", sub: "Data Science Article", type: "article", catLabel: "Article", href: "fresh/posts/geopandas-analysis.html",
+      { title: "Geospatial Analysis with GeoPandas", sub: "Data Science Article", type: "article", catLabel: "Article", href: "../../fresh/posts/geopandas-analysis.html",
         desc: "Practical introduction to geospatial data analysis using GeoPandas, spatial joins, and choropleth maps with real-world delivery data.",
         tags: ["GeoPandas", "Folium", "Python", "Spatial Data"] },
-      { title: "From Markdown to PDF: Building MarkTex", sub: "Dev Journal", type: "article", catLabel: "Article", href: "fresh/posts/building-marktex.html",
+      { title: "From Markdown to PDF: Building MarkTex", sub: "Dev Journal", type: "article", catLabel: "Article", href: "../../fresh/posts/building-marktex.html",
         desc: "Engineering story behind building MarkTex — full Markdown + LaTeX editor with annotation support and in-browser PDF generation.",
         tags: ["Markdown", "LaTeX", "Wasmer", "Product"] },
-      { title: "Keystroke Dynamics as a Biometric", sub: "Research Adaptation", type: "article", catLabel: "Article", href: "fresh/posts/keystroke-dynamics.html",
+      { title: "Keystroke Dynamics as a Biometric", sub: "Research Adaptation", type: "article", catLabel: "Article", href: "../../fresh/posts/keystroke-dynamics.html",
         desc: "Reader-friendly adaptation of TypeState research exploring typing patterns as behavioral fingerprints for security.",
         tags: ["Biometrics", "Security", "Research"] },
-      { title: "GitSyntropy Algorithm Article", sub: "Team Matching Story", type: "article", catLabel: "Article", href: "fresh/posts/gitsyntropy.html",
+      { title: "GitSyntropy Algorithm Article", sub: "Team Matching Story", type: "article", catLabel: "Article", href: "../../fresh/posts/gitsyntropy.html",
         desc: "Deep dive into Vedic astrology inspired team matching using GitHub chronotype metrics.",
         tags: ["Algorithms", "DevOps", "Innovation"] },
 

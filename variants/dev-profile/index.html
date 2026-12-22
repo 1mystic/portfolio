@@ -62,7 +62,7 @@
 </script>
 
 <!-- Optional data source. If it is missing, the page falls back to built-in values. -->
-<script src="../data/portfolio-data.js"></script>
+<script src="../../data/portfolio-data.js"></script>
 
 <style>
   /* =====================================================================
@@ -2233,7 +2233,7 @@
 </header>
 
 <!-- preload="none": the song only downloads when someone presses play -->
-<audio id="bg-audio" loop preload="none" src="../assets/audio/bgsong.opus"></audio>
+<audio id="bg-audio" loop preload="none" src="../../assets/audio/bgsong.opus"></audio>
 
 <main id="hero">
   <div class="hero-glass" aria-hidden="true"></div>
@@ -2446,8 +2446,8 @@
     <div class="section-kicker">09 / contact</div>
     <a class="foot-mail" href="mailto:atharvkhare18@gmail.com">atharvkhare18@gmail.com</a>
     <nav class="foot-links" aria-label="Site pages and more socials">
-      <a class="foot-link" href="../"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg>Home</a>
-      <a class="foot-link" href="../socials.html"><svg class="ic" aria-hidden="true"><use href="#i-at"/></svg>Socials</a>
+      <a class="foot-link" href="../../index.html"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg>Home</a>
+      <a class="foot-link" href="../../socials.html"><svg class="ic" aria-hidden="true"><use href="#i-at"/></svg>Socials</a>
       <!-- Discord has no public profile URL for a username (only numeric user IDs),
            so this button copies the username instead -->
       <button class="foot-link" type="button" data-copy="1mystic" title="Copy Discord username" aria-label="Copy Discord username">
@@ -3740,7 +3740,7 @@
      7. CONTENT
      Everything below is rendered from data. Priority:
        1. ../data/portfolio-data.json      (fetched)
-       2. window.PORTFOLIO_DATA            (../data/portfolio-data.js)
+       2. window.PORTFOLIO_DATA            (../../data/portfolio-data.js)
        3. FALLBACK_DATA                    (below, used for anything missing)
      Any list that is missing or empty in the source falls back on its own,
      so a partial data file still renders a complete page.
@@ -3859,7 +3859,7 @@
     function resolveAsset(path) {
       if (!path) return '';
       if (/^(https?:|data:|\.\.\/|\/)/.test(path)) return path;
-      if (path.startsWith('assets/') || path.startsWith('fresh/')) return '../' + path;
+      if (path.startsWith('assets/') || path.startsWith('fresh/')) return '../../' + path;
       return path;
     }
 
@@ -3896,7 +3896,7 @@
     /* ---------- source normalisation ---------- */
     function fromPortfolioScript(source) {
       if (!source) return null;
-      const base = { basePath: '../' };
+      const base = { basePath: '../../' };
       const read = (getter, key) => {
         try {
           return typeof source[getter] === 'function' ? source[getter](base) : source[key];
@@ -4380,7 +4380,7 @@
     renderAll(current);
 
     // then upgrade with the JSON file if it is reachable
-    fetch('../data/portfolio-data.json')
+    fetch('../../data/portfolio-data.json')
       .then((response) => (response.ok ? response.json() : null))
       .then((json) => {
         if (!json) return;

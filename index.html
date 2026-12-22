@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=DM+Sans:wght@500;700&family=Raleway:wght@700;800&family=Fira+Code:wght@500;600&display=swap" rel="stylesheet">
 
-  <script src="/visit-counter.js" defer></script>
+  <script src="assets/js/visit-counter.js" defer></script>
   
   <style>
     :root {
@@ -40,11 +40,9 @@
 
     body {
       background-color: var(--paper);
-      /* Grid background mimicking premium graph paper */
-      background-image: 
-        linear-gradient(rgba(168, 162, 158, 0.08) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(168, 162, 158, 0.08) 1px, transparent 1px);
-      background-size: 24px 24px;
+      /* Ivory herringbone cloth, rendered by data/scripts/make-fabric.py */
+      background-image: url('assets/decor/herringbone.jpg');
+      background-size: 512px 512px;
       color: var(--ink);
       height: 100vh;
       overflow: hidden;
@@ -81,10 +79,8 @@
       position: absolute;
       top: 0; left: 0; width: 100%; height: 100%;
       background-color: var(--paper);
-      background-image: 
-        linear-gradient(rgba(168, 162, 158, 0.08) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(168, 162, 158, 0.08) 1px, transparent 1px);
-      background-size: 24px 24px;
+      background-image: url('assets/decor/herringbone.jpg');
+      background-size: 512px 512px;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -137,9 +133,7 @@
     }
     
     .start-panel {
-      background: rgba(255, 255, 255, 0.85); /* Translucent white */
-      backdrop-filter: blur(8px); /* Soft glassmorphism blur showing graph paper underneath */
-      -webkit-backdrop-filter: blur(8px);
+      background: transparent;
       border: 3px solid var(--ink);
       padding: 36px 48px; /* Slightly reduced vertical padding for better spacing */
       box-shadow: 12px 12px 0px var(--ink);
@@ -972,9 +966,10 @@
 
 .desktop-welcome .start-panel {
   background: transparent;
-  border: 3px solid var(--ink);
+  border: 2px solid #8B7E74;
+  border-radius: 12px;
   padding: 24px 22px 20px;
-  box-shadow: 10px 10px 0px var(--ink);
+  box-shadow: 5px 5px 0 #8B7E74;
   width: 100%;
   position: relative;
   margin-top: 0;
@@ -1022,19 +1017,19 @@
 .desktop-welcome .start-panel p.subtitle {
   font-family: var(--body-font);
   font-size: 13px;
-  color: #5D4037;
-  font-weight: 600;
+  color: #5c4f45;
+  font-weight: 500;
   margin-bottom: 14px;
 }
 
 .desktop-welcome .character-selection-title {
-  font-family: var(--mono-font);
+  font-family: var(--pixel-font);
   font-size: 10px;
-  font-weight: 600;
-  color: #8B7E74;
-  margin-bottom: 10px;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
+  font-weight: 400;
+  color: #6b5e54;
+  margin-bottom: 14px;
+  text-transform: none;
+  letter-spacing: 0.04em;
 }
 
 .desktop-welcome .character-select-row {
@@ -1049,8 +1044,10 @@
 .desktop-welcome .character-card {
   width: 120px;
   height: 140px;
-  border: 3px solid var(--ink);
-  background: var(--surface);
+  border: 2px solid #A8A29E;
+  border-radius: 8px;
+  color: #4a3f37;
+  background: #FBF8F3;
   cursor: pointer;
   display: flex;
   flex-direction: column;
@@ -1059,7 +1056,7 @@
   padding: 10px;
   position: relative;
   transition: all 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-  box-shadow: 4px 4px 0px var(--ink);
+  box-shadow: 3px 3px 0 #A8A29E;
 }
 
 .desktop-welcome .character-card svg {
@@ -1070,10 +1067,10 @@
 }
 
 .desktop-welcome .character-card span {
-  font-family: var(--heading-font);
-  font-weight: 700;
-  font-size: 15px;
-  margin-top: 8px;
+  font-family: var(--pixel-font);
+  font-weight: 400;
+  font-size: 11px;
+  margin-top: 12px;
 }
 
 .desktop-welcome .character-card:hover {
@@ -1130,7 +1127,7 @@
 .desktop-welcome .character-card[data-char="moss"].selected {
   background: var(--lime-pale);
   border-color: var(--lime-border);
-  box-shadow: 6px 6px 0px var(--lime-border);
+  box-shadow: 3px 3px 0 var(--lime-border);
   color: var(--lime-text);
 }
 
@@ -1138,7 +1135,7 @@
 .desktop-welcome .character-card[data-char="sigma"].selected {
   background: var(--blue-pale);
   border-color: var(--blue-border);
-  box-shadow: 6px 6px 0px var(--blue-border);
+  box-shadow: 3px 3px 0 var(--blue-border);
   color: var(--blue-text);
 }
 
@@ -1146,7 +1143,7 @@
 .desktop-welcome .character-card[data-char="byte"].selected {
   background: var(--green-pale);
   border-color: var(--green-border);
-  box-shadow: 6px 6px 0px var(--green-border);
+  box-shadow: 3px 3px 0 var(--green-border);
   color: var(--green-text);
 }
 
@@ -1154,7 +1151,7 @@
 .desktop-welcome .character-card[data-char="squishy"].selected {
   background: var(--rose-pale);
   border-color: var(--rose-border);
-  box-shadow: 6px 6px 0px var(--rose-border);
+  box-shadow: 3px 3px 0 var(--rose-border);
   color: var(--rose-text);
 }
 
@@ -1192,56 +1189,55 @@
 
 .desktop-welcome .start-btn {
   font-family: var(--pixel-font);
-  font-size: 13px;
+  font-size: 12px;
+  letter-spacing: 0.04em;
   padding: 14px 24px;
-  background: var(--surface);
-  color: var(--ink);
-  border: 4px solid var(--ink);
+  background: #EDE7DF;
+  color: #4a3f37;
+  border: 2px solid #6b5e54;
+  border-radius: 6px;
   cursor: pointer;
-  box-shadow: 6px 6px 0px var(--ink);
-  transition: all 0.2s;
+  box-shadow: 3px 3px 0 #6b5e54;
+  transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
   text-transform: uppercase;
 }
 
 .desktop-welcome .start-btn:hover {
-  background: var(--ink);
-  color: var(--surface);
-  transform: translate(-2px, -2px);
-  box-shadow: 8px 8px 0px var(--sage);
+  background: #E2D9CE;
+  color: #4a3f37;
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 #6b5e54;
 }
 
 .desktop-welcome .direct-enter-btn {
-  font-family: var(--heading-font) !important;
-  font-weight: 800 !important;
-  font-size: 15px !important;
-  background: repeating-linear-gradient(
-    -45deg,
-    #EEDEB6 0px, #EEDEB6 8px,
-    #DFD0A7 8px, #DFD0A7 16px
-  ) !important;
-  color: var(--ink) !important;
-  border: 4px solid var(--ink) !important;
-  box-shadow: 6px 6px 0px var(--ink) !important;
+  font-family: var(--pixel-font) !important;
+  font-weight: 400 !important;
+  font-size: 12px !important;
+  background: #F1E6C8 !important;
+  color: #5c4a22 !important;
+  border: 2px solid #a8925a !important;
+  box-shadow: 3px 3px 0 #a8925a !important;
   cursor: pointer;
-  transition: all 0.2s;
+  transition: transform 0.15s, box-shadow 0.15s;
 }
 
 .desktop-welcome .direct-enter-btn:hover {
-  background: var(--ink) !important;
-  color: var(--surface) !important;
-  transform: translate(-2px, -2px) !important;
-  box-shadow: 8px 8px 0px var(--sage) !important;
+  background: #EADCB6 !important;
+  color: #5c4a22 !important;
+  transform: translate(2px, 2px) !important;
+  box-shadow: 1px 1px 0 #a8925a !important;
 }
 
 .desktop-welcome .start-instructions {
-  font-family: var(--mono-font);
-  font-size: 10px;
-  color: var(--sage);
+  font-family: var(--body-font);
+  font-size: 12px;
+  color: #6b5e54;
   line-height: 1.5;
-  text-transform: uppercase;
-  border-top: 2px dashed var(--surface-sunken);
+  text-transform: none;
+  max-width: 250px;
+  border-top: 2.5px dotted #D7CCC8;
   padding-top: 14px;
-  margin-top: 6px;
+  margin: 6px auto 0;
 }
 
 .desktop-welcome .achievements-section {
@@ -1264,6 +1260,26 @@
 .desktop-welcome .work-btn + .work-btn { color: #6b625c; background: #F2EFEB; border-color: #A8A29E; box-shadow: 3px 3px 0 #A8A29E; }
 .desktop-welcome .work-btn:hover, .desktop-welcome .work-btn:focus-visible { transform: translate(2px, 2px); box-shadow: 1px 1px 0 currentColor; }
 
+.desktop-welcome :is(.character-card, .start-btn, .work-btn):focus-visible { outline: 2px solid #5c4f45; outline-offset: 4px; }
+
+/* theme variants menu, next to the work links */
+.desktop-welcome .theme-menu { position: relative; }
+.desktop-welcome .theme-menu summary.work-btn { display: block; font-size: 1em; list-style: none; cursor: pointer; color: #4f6350; background: #E9EFE6; border-color: #93a78f; box-shadow: 3px 3px 0 #93a78f; user-select: none; }
+.desktop-welcome .theme-menu summary.work-btn:hover, .desktop-welcome .theme-menu summary.work-btn:focus-visible { background: #DDE7D9; box-shadow: 1px 1px 0 #93a78f; }
+.desktop-welcome .theme-menu summary::-webkit-details-marker { display: none; }
+.desktop-welcome .theme-menu summary span { display: inline-block; transition: transform 0.15s; }
+.desktop-welcome .theme-menu[open] summary span { transform: rotate(180deg); }
+.desktop-welcome .theme-menu ul {
+  position: absolute; top: calc(100% + 10px); left: 0; z-index: 30; width: max-content; min-width: 100%; max-width: calc(100vw - 48px);
+  margin: 0; padding: 6px; list-style: none; background: #FBF8F3; border: 2px solid #8B7E74; border-radius: 6px; box-shadow: 4px 4px 0 #8B7E74;
+}
+.desktop-welcome .theme-menu li a {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 20px; padding: 9px 10px; border-radius: 4px;
+  font-family: var(--pixel-font); font-size: 11px; letter-spacing: 0.04em; color: #4a3f37; text-decoration: none;
+}
+.desktop-welcome .theme-menu li small { font-family: system-ui, sans-serif; font-size: 12px; letter-spacing: 0; color: #6b625c; }
+.desktop-welcome .theme-menu li a:hover, .desktop-welcome .theme-menu li a:focus-visible { background: #E9EFE6; }
+
 /* side-by-side layout: both columns share one height, the panel centres its content */
 @media (min-width: 1025px) {
   .desktop-welcome .start-screen-container { align-items: stretch; }
@@ -1272,7 +1288,7 @@
   .desktop-welcome .start-right-col .start-panel { flex: 1; display: flex; flex-direction: column; justify-content: center; }
 }
 /* narrow laptops: give the run panel room so its buttons stay on one line, and shrink the corner Totoro */
-@media (min-width: 1025px) and (max-width: 1366px) { .desktop-totoro.br { width: 150px; height: 150px; } }
+@media (min-width: 1025px) and (max-width: 1366px) { body .desktop-totoro.br { width: 150px; height: 150px; } }
 @media (min-width: 1200px) and (max-width: 1366px) {
   .desktop-welcome .start-screen-container { gap: 28px; }
   .desktop-welcome .start-left-col { min-width: 0; }
@@ -1289,7 +1305,7 @@
 
 .desktop-welcome .achievement-ticket-container,
 .desktop-welcome .achievement-ticket {
-  background: #FDF5F0;
+  background: transparent;
   border: 2.5px dashed #895f5b;
   border-radius: 12px;
   padding: 14px 0;
@@ -1526,7 +1542,7 @@
 
   .desktop-welcome .start-panel {
     padding: 28px 18px 22px;
-    box-shadow: 6px 6px 0px var(--ink);
+    box-shadow: 4px 4px 0 #8B7E74;
   }
 
   .desktop-welcome .start-panel h1 { font-size: 20px; }
@@ -1548,12 +1564,11 @@
     width: 100%;
     height: 128px;
     padding: 8px;
-    box-shadow: 3px 3px 0px var(--ink);
   }
 
   .desktop-welcome .character-card svg { width: 64px; height: 64px; }
 
-  .desktop-welcome .character-card span { font-size: 13px; margin-top: 6px; }
+  .desktop-welcome .character-card span { font-size: 10px; margin-top: 8px; }
 
   .desktop-welcome .character-card .selected-stamp {
     width: 20px;
@@ -1567,12 +1582,11 @@
     gap: 14px;
   }
 
-  .desktop-welcome .start-btn { padding: 11px 16px; font-size: 11px; box-shadow: 4px 4px 0 var(--ink); }
+  .desktop-welcome .start-btn { padding: 11px 16px; font-size: 10px; }
 
   .desktop-welcome .direct-enter-btn {
     padding: 11px 16px !important;
-    font-size: 12px !important;
-    box-shadow: 4px 4px 0 var(--ink) !important;
+    font-size: 10px !important;
   }
 
   .character-card[data-char="moss"]:hover svg,
@@ -1615,11 +1629,11 @@ body.game-active .desktop-totoro {
     <div class="entrance-header">
       <div class="entrance-logo">ATHARV KHARE</div>
       <nav class="entrance-nav">
-        <a href="profile.html">PORTFOLIO</a>
+        <a href="portfolio.html">PORTFOLIO</a>
         <a href="fresh/blog.html">BLOGS</a>
         <a href="Atharv-Khare.pdf" target="_blank">RESUME PDF</a>
         <a href="socials.html">SOCIAL LINKS</a>
-        <a href="showcase.html">VIEW MY WORK</a>
+        <a href="portfolio.html">VIEW MY WORK</a>
         <a href="work.html">WORK INDEX</a>
       </nav>
     </div>
@@ -1716,7 +1730,7 @@ body.game-active .desktop-totoro {
 <div class="start-left-col">
 <h1 class="brand-title">ATHARV KHARE</h1>
 <nav aria-label="Main Navigation" class="brand-nav">
-<a class="active" href="profile.html">PORTFOLIO</a>
+<a class="active" href="portfolio.html">PORTFOLIO</a>
 <a href="fresh/blog.html">BLOGS</a>
 <a href="Atharv-Khare.pdf" rel="noopener" target="_blank">RESUME</a>
 <a href="socials.html">SOCIALs</a>
@@ -1729,13 +1743,24 @@ body.game-active .desktop-totoro {
 <span class="p-divider">|</span>
 <span class="p-brown">BA</span>
 </div>
-<!-- WORK LINKS: quick routes to the showcase and the full work index -->
+<!-- WORK LINKS: quick routes to the portfolio and the full work index -->
 <div class="section-block work-cta" aria-label="View my work">
 <div class="section-label">See my work</div>
 <div class="dotted-divider-line"></div>
 <div class="work-cta-row">
-<a class="work-btn primary" href="showcase.html">VIEW MY WORK &#8599;</a>
+<a class="work-btn primary" href="portfolio.html">VIEW MY WORK &#8599;</a>
 <a class="work-btn" href="work.html">WORK INDEX &#8599;</a>
+<details class="theme-menu" id="themeMenu">
+<summary class="work-btn">THEMES <span aria-hidden="true">&#9662;</span></summary>
+<ul aria-label="Portfolio theme variants">
+<li><a href="variants/profile/index.html"><span>KINETIC</span><small>bold, animated</small></a></li>
+<li><a href="variants/minimal/index.html"><span>MINIMAL</span><small>quiet, light and dark</small></a></li>
+<li><a href="variants/squishy/index.html"><span>SQUISHY</span><small>soft and playful</small></a></li>
+<li><a href="variants/dev-profile/index.html"><span>DEV PROFILE</span><small>for developers</small></a></li>
+<li><a href="variants/showcase/index.html"><span>SHOWCASE</span><small>research first</small></a></li>
+<li><a href="variants/stream/index.html"><span>STREAM</span><small>one filterable feed</small></a></li>
+</ul>
+</details>
 </div>
 </div>
 <div class="section-block">
@@ -1876,7 +1901,7 @@ body.game-active .desktop-totoro {
 </svg>
 </div>
 <div class="desktop-totoro br" title="Bottom-Right Totoro Illustration">
-<img class="totoro-img" src="totoro.webp" alt="Totoro illustration">
+<img class="totoro-img" src="assets/images/totoro.webp" alt="Totoro illustration">
 </div>
 <div id="gameWrapper">
     <div id="sakuraContainer"></div>
@@ -1908,7 +1933,7 @@ body.game-active .desktop-totoro {
 
     <!-- Pinned bookmark tabs on margins -->
     <div class="sign-wrapper" id="sign-moss">
-      <a href="profile.html" class="sign-container moss">
+      <a href="variants/profile/index.html" class="sign-container moss">
         <div class="sign-board">
           <svg class="avatar-icon" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
             <path d="M50 38 L50 22" stroke-width="4" />
@@ -1928,7 +1953,7 @@ body.game-active .desktop-totoro {
     </div>
 
     <div class="sign-wrapper" id="sign-sigma">
-      <a href="minimal/portfolio.html" class="sign-container sigma">
+      <a href="variants/minimal/index.html" class="sign-container sigma">
         <div class="sign-board">
           <svg class="avatar-icon" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
             <rect x="25" y="30" width="50" height="50" fill="var(--surface)" stroke-width="3.5" />
@@ -1947,7 +1972,7 @@ body.game-active .desktop-totoro {
     </div>
 
     <div class="sign-wrapper" id="sign-byte">
-      <a href="dev-profile/portfolio.html" class="sign-container byte">
+      <a href="variants/dev-profile/index.html" class="sign-container byte">
         <div class="sign-board">
           <svg class="avatar-icon" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
             <rect x="22" y="28" width="56" height="46" rx="8" fill="var(--surface)" stroke-width="3.5" />
@@ -1967,7 +1992,7 @@ body.game-active .desktop-totoro {
     </div>
 
     <div class="sign-wrapper" id="sign-squishy">
-      <a href="squishy/portfolio.html" class="sign-container squishy">
+      <a href="variants/squishy/index.html" class="sign-container squishy">
         <div class="sign-board">
           <svg class="avatar-icon" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
             <polygon points="50,80 15,30 35,15 50,45 65,15 85,30" fill="var(--surface)" />
@@ -2065,13 +2090,25 @@ body.game-active .desktop-totoro {
     };
 
     const CHARACTER_PORTFOLIO_URLS = {
-      moss: 'profile.html',
-      sigma: 'minimal/portfolio.html',
-      byte: 'dev-profile/portfolio.html',
-      squishy: 'squishy/portfolio.html'
+      moss: 'variants/profile/index.html',
+      sigma: 'variants/minimal/index.html',
+      byte: 'variants/dev-profile/index.html',
+      squishy: 'variants/squishy/index.html'
     };
 
     // Character Selection
+    // Theme variants menu: close on outside click or Escape
+    const themeMenu = document.getElementById('themeMenu');
+    document.addEventListener('click', (e) => {
+      if (themeMenu.open && !themeMenu.contains(e.target)) themeMenu.open = false;
+    });
+    themeMenu.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && themeMenu.open) {
+        themeMenu.open = false;
+        themeMenu.querySelector('summary').focus();
+      }
+    });
+
     function selectCharacter(charId) {
       selectedChar = charId;
       document.querySelectorAll('.character-card').forEach(card => {

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found | Atharv Khare</title>
+<script>
+// Pages that moved into variants/. Forwards old links on GitHub Pages; Cloudflare uses _redirects.
+(function () {
+  var MOVED = {
+    "profile": "variants/profile/",
+    "stream": "variants/stream/",
+    "showcase": "variants/showcase/",
+    "minimal/portfolio": "variants/minimal/",
+    "squishy/portfolio": "variants/squishy/",
+    "squishy/preloader": "variants/squishy/preloader.html",
+    "dev-profile/portfolio": "variants/dev-profile/"
+  };
+  var base = location.hostname.slice(-10) === '.github.io' ? '/portfolio/' : '/';
+  var path = location.pathname.slice(base.length).replace(/\.html$/, '').replace(/\/$/, '');
+  if (Object.prototype.hasOwnProperty.call(MOVED, path)) {
+    location.replace(base + MOVED[path] + location.search + location.hash);
+  }
+  addEventListener('DOMContentLoaded', function () { document.getElementById('home').href = base; });
+})();
+</script>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-content: center; gap: 12px; text-align: center; padding: 24px; background: #faf7f2; color: #4a3f37; font: 18px/1.5 Georgia, serif; }
+  h1 { margin: 0; font-size: 32px; font-weight: 500; } p { margin: 0; } a { color: #6f4a30; }
+</style>
+</head>
+<body>
+<h1>Page not found</h1>
+<p>This page doesn&rsquo;t exist or has moved. <a id="home" href="/">Go to the homepage</a></p>
+</body>
+</html>

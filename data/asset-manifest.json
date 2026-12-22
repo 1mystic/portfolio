@@ -8,79 +8,79 @@
       "items": [
         {
           "filename": "Bayes-inspector.webp",
-          "path": "projects/Bayes-inspector.webp",
+          "path": "assets/projects/Bayes-inspector.webp",
           "format": "webp",
           "sizeBytes": 57390
         },
         {
           "filename": "ecoview.webp",
-          "path": "projects/ecoview.webp",
+          "path": "assets/projects/ecoview.webp",
           "format": "webp",
           "sizeBytes": 37590
         },
         {
           "filename": "episteme.webp",
-          "path": "projects/episteme.webp",
+          "path": "assets/projects/episteme.webp",
           "format": "webp",
           "sizeBytes": 68372
         },
         {
           "filename": "git-sync.webp",
-          "path": "projects/git-sync.webp",
+          "path": "assets/projects/git-sync.webp",
           "format": "webp",
           "sizeBytes": 38522
         },
         {
           "filename": "gitsync-demo.gif",
-          "path": "projects/gitsync-demo.gif",
+          "path": "assets/projects/gitsync-demo.gif",
           "format": "gif",
           "sizeBytes": 18447134
         },
         {
           "filename": "gitsync-demo.webp",
-          "path": "projects/gitsync-demo.webp",
+          "path": "assets/projects/gitsync-demo.webp",
           "format": "webp",
           "sizeBytes": 902244
         },
         {
           "filename": "gitsync-demo_opt.gif",
-          "path": "projects/gitsync-demo_opt.gif",
+          "path": "assets/projects/gitsync-demo_opt.gif",
           "format": "gif",
           "sizeBytes": 4283531
         },
         {
           "filename": "gridlock.webp",
-          "path": "projects/gridlock.webp",
+          "path": "assets/projects/gridlock.webp",
           "format": "webp",
           "sizeBytes": 189772
         },
         {
           "filename": "mitra.webp",
-          "path": "projects/mitra.webp",
+          "path": "assets/projects/mitra.webp",
           "format": "webp",
           "sizeBytes": 29536
         },
         {
           "filename": "plume-web.webp",
-          "path": "projects/plume-web.webp",
+          "path": "assets/projects/plume-web.webp",
           "format": "webp",
           "sizeBytes": 39640
         },
         {
           "filename": "plume.svg",
-          "path": "projects/plume.svg",
+          "path": "assets/projects/plume.svg",
           "format": "svg",
           "sizeBytes": 6995
         },
         {
           "filename": "reflecta.webp",
-          "path": "projects/reflecta.webp",
+          "path": "assets/projects/reflecta.webp",
           "format": "webp",
           "sizeBytes": 61214
         },
         {
           "filename": "sentio.webp",
-          "path": "projects/sentio.webp",
+          "path": "assets/projects/sentio-alt.webp",
           "format": "webp",
           "sizeBytes": 45138
         },
@@ -170,79 +170,79 @@
       "items": [
         {
           "filename": "radial-ring.png",
-          "path": "geo-images/radial-ring.png",
+          "path": "assets/decor/radial-ring.png",
           "format": "png",
           "sizeBytes": 249965
         },
         {
           "filename": "radial-ring.webp",
-          "path": "geo-images/radial-ring.webp",
+          "path": "assets/decor/radial-ring.webp",
           "format": "webp",
           "sizeBytes": 112444
         },
         {
           "filename": "radial-tri.png",
-          "path": "geo-images/radial-tri.png",
+          "path": "assets/decor/radial-tri.png",
           "format": "png",
           "sizeBytes": 797451
         },
         {
           "filename": "radial-tri.webp",
-          "path": "geo-images/radial-tri.webp",
+          "path": "assets/decor/radial-tri.webp",
           "format": "webp",
           "sizeBytes": 20488
         },
         {
           "filename": "sqaure.jpg",
-          "path": "geo-images/sqaure.jpg",
+          "path": "assets/decor/sqaure.jpg",
           "format": "jpg",
           "sizeBytes": 141373
         },
         {
           "filename": "sqaure.png",
-          "path": "geo-images/sqaure.png",
+          "path": "assets/decor/sqaure.png",
           "format": "png",
           "sizeBytes": 106963
         },
         {
           "filename": "sqaure.webp",
-          "path": "geo-images/sqaure.webp",
+          "path": "assets/decor/sqaure.webp",
           "format": "webp",
           "sizeBytes": 48648
         },
         {
           "filename": "truss-wheel.jpg",
-          "path": "geo-images/truss-wheel.jpg",
+          "path": "assets/decor/truss-wheel.jpg",
           "format": "jpg",
           "sizeBytes": 170138
         },
         {
           "filename": "truss-wheel.png",
-          "path": "geo-images/truss-wheel.png",
+          "path": "assets/decor/truss-wheel.png",
           "format": "png",
           "sizeBytes": 352865
         },
         {
           "filename": "truss-wheel.webp",
-          "path": "geo-images/truss-wheel.webp",
+          "path": "assets/decor/truss-wheel.webp",
           "format": "webp",
           "sizeBytes": 137536
         },
         {
           "filename": "whirpool.jpg",
-          "path": "geo-images/whirpool.jpg",
+          "path": "assets/decor/whirpool.jpg",
           "format": "jpg",
           "sizeBytes": 182857
         },
         {
           "filename": "whirpool.png",
-          "path": "geo-images/whirpool.png",
+          "path": "assets/decor/whirpool.png",
           "format": "png",
           "sizeBytes": 652670
         },
         {
           "filename": "whirpool.webp",
-          "path": "geo-images/whirpool.webp",
+          "path": "assets/decor/whirpool.webp",
           "format": "webp",
           "sizeBytes": 223944
         },
@@ -284,7 +284,7 @@
         },
         {
           "filename": "jute.png",
-          "path": "dev-profile/assets/jute.png",
+          "path": "variants/dev-profile/assets/jute.png",
           "format": "png",
           "sizeBytes": 486758
         }
@@ -758,7 +758,7 @@
       "items": [
         {
           "filename": "digital-yoda.webp",
-          "path": "digital-yoda.webp",
+          "path": "assets/images/digital-yoda.webp",
           "format": "webp",
           "sizeBytes": 324348
         },
@@ -770,13 +770,13 @@
         },
         {
           "filename": "yoda_bw.webp",
-          "path": "yoda_bw.webp",
+          "path": "assets/images/yoda_bw.webp",
           "format": "webp",
           "sizeBytes": 266698
         },
         {
           "filename": "self.webp",
-          "path": "self.webp",
+          "path": "assets/images/self.webp",
           "format": "webp",
           "sizeBytes": 12026
         },
@@ -788,13 +788,13 @@
         },
         {
           "filename": "totoro.webp",
-          "path": "totoro.webp",
+          "path": "assets/images/totoro.webp",
           "format": "webp",
           "sizeBytes": 16316
         },
         {
           "filename": "avatar-dots.svg",
-          "path": "avatar-dots.svg",
+          "path": "assets/images/avatar-dots.svg",
           "format": "svg",
           "sizeBytes": 102058
         },

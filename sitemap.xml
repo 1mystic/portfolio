@@ -7,13 +7,13 @@
         <priority>1.0</priority>
     </url>
     <url>
-        <loc>https://1mystic.github.io/portfolio/profile.html</loc>
+        <loc>https://1mystic.github.io/portfolio/variants/profile/</loc>
         <lastmod>2026-09-26</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
-        <loc>https://1mystic.github.io/portfolio/stream.html</loc>
+        <loc>https://1mystic.github.io/portfolio/variants/stream/</loc>
         <lastmod>2026-09-26</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
@@ -25,13 +25,19 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://1mystic.github.io/portfolio/portfolio.html</loc>
+        <lastmod>2026-12-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
         <loc>https://1mystic.github.io/portfolio/work.html</loc>
         <lastmod>2026-10-24</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://1mystic.github.io/portfolio/showcase.html</loc>
+        <loc>https://1mystic.github.io/portfolio/variants/showcase/</loc>
         <lastmod>2026-12-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
@@ -49,25 +55,25 @@
         <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://1mystic.github.io/portfolio/minimal/portfolio.html</loc>
+        <loc>https://1mystic.github.io/portfolio/variants/minimal/</loc>
         <lastmod>2026-09-26</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://1mystic.github.io/portfolio/squishy/portfolio.html</loc>
+        <loc>https://1mystic.github.io/portfolio/variants/squishy/</loc>
         <lastmod>2026-09-26</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://1mystic.github.io/portfolio/squishy/preloader.html</loc>
+        <loc>https://1mystic.github.io/portfolio/variants/squishy/preloader.html</loc>
         <lastmod>2026-09-26</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
-        <loc>https://1mystic.github.io/portfolio/dev-profile/portfolio.html</loc>
+        <loc>https://1mystic.github.io/portfolio/variants/dev-profile/</loc>
         <lastmod>2026-09-26</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
