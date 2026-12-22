@@ -978,7 +978,7 @@ dialog::backdrop { background: rgb(25 17 11 / .45); }
   }
 
   /* Case viewer */
-  const AUTO_MS = 8000;
+  const AUTO_MS = 4500;
   let elapsed = 0, last = performance.now();
   function setAuto(on, persist) {
     state.auto = on; elapsed = 0; $("progress").style.width = "0";
