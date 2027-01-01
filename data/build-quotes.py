@@ -122,7 +122,8 @@ parts = {
         "author": {"@type": "Person", "@id": "https://atharvk.pages.dev/#atharv", "name": ME, "url": "https://atharvk.pages.dev/",
                    "sameAs": ["https://github.com/1mystic", "https://linkedin.com/in/atharvkhare/"]},
         "hasPart": [{"@type": "Quotation", "text": q["text"], "url": f"{URL}#{q['id']}",
-                     "creator": {"@id": "https://atharvk.pages.dev/#atharv"}} for q in mine],
+                     "creator": {"@id": "https://atharvk.pages.dev/#atharv"},
+                     **({"creditText": f"{ME}. {q['note']}"} if "note" in q else {})} for q in mine],
     }, ensure_ascii=False).replace("</", "<\\/") + "</script>",
 }
 
