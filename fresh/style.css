@@ -3083,3 +3083,84 @@ body.dark-mode .sort-menu {
 body.dark-mode .url-preview-thumb {
     background: #000;
 }
+
+/* --- 14. QUOTES BANNER (blog page) --- */
+.quotes-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem 3rem;
+    min-height: 210px;
+    margin-bottom: 2rem;
+    padding: 2.5rem clamp(1.5rem, 9%, 8rem);
+    background: #52150f url('../assets/decor/gold-clouds-wide.jpg') center / cover;
+    border-radius: 8px;
+    color: #fbeedb;
+    text-decoration: none;
+}
+
+.quotes-banner-line {
+    flex: 1 1 0;
+    max-width: 36ch;
+    font-family: 'Libre Caslon Text', Georgia, serif;
+    font-size: clamp(1.2rem, 1.9vw, 1.55rem);
+    line-height: 1.4;
+    text-wrap: balance;
+}
+
+.quotes-banner-side {
+    display: grid;
+    justify-items: start;
+    gap: 0.6rem;
+}
+
+.quotes-banner-go {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0 1.1rem;
+    background: #f0c676;
+    border-radius: 6px;
+    color: #3a0f0a;
+    font-weight: 600;
+}
+
+.quotes-banner-go .material-symbols-outlined {
+    font-size: 1.25rem;
+    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.quotes-banner:hover .quotes-banner-go .material-symbols-outlined {
+    transform: translateX(4px);
+}
+
+.quotes-banner:focus-visible {
+    outline: 2px solid var(--text-main);
+    outline-offset: 3px;
+}
+
+.quotes-banner-count {
+    font-size: 0.875rem;
+}
+
+@media (max-width: 800px) {
+    .quotes-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        min-height: 360px;
+        padding: 5.5rem 1.5rem 4.5rem;
+        background-image: url('../assets/decor/gold-clouds-square.jpg');
+    }
+
+    .quotes-banner-line {
+        flex: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .quotes-banner-go .material-symbols-outlined {
+        transition: none;
+    }
+}

@@ -13,7 +13,7 @@
 | `portfolio.html` | Main portfolio, opened by "View my work" |
 | `work.html`, `socials.html`, `links.html` | Work index and link pages |
 | `variants/` | Portfolio themes: `profile`, `minimal`, `squishy`, `dev-profile`, `showcase`, `stream` |
-| `fresh/` | Blog and posts |
+| `fresh/` | Blog, posts and quotes (edit `fresh/quotes.json`, then run `python3 data/build-quotes.py`) |
 | `assets/` | Shared images, scripts, fonts and audio |
 | `data/` | Portfolio data used by the variants; one-off scripts in `data/scripts/` |
 | `functions/` | Cloudflare Pages functions (visit and read counters) |

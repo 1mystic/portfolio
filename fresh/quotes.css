@@ -1,0 +1,132 @@
+/* Quotes page: a gold-cloud screen on lacquer (data/scripts/make-gold-clouds.py), then a wall of dyed cards.
+   Steps: 8 12 16 24 40 64. Corners 8px. */
+body.quotes-page {
+    --bg-color: oklch(0.925 0.032 76);
+    --ink: oklch(0.26 0.045 38); --soft: oklch(0.43 0.05 42); --rule: oklch(0.78 0.05 70);
+    --paper: oklch(0.975 0.016 82); --lacquer: #5f1a13; --cream: #fbeedb; --gold: #f0c676; --on-gold: #3a0f0a;
+    --fill-l: 0.865; --text-l: 0.29; --sub-l: 0.41;
+    --display: 'Libre Caslon Display', 'Libre Caslon Text', Georgia, serif; --book: 'Libre Caslon Text', Georgia, serif;
+    color: var(--ink);
+}
+body.quotes-page.dark-mode {
+    --bg-color: oklch(0.185 0.022 35);
+    --ink: oklch(0.93 0.025 80); --soft: oklch(0.76 0.035 72); --rule: oklch(0.38 0.04 45);
+    --paper: oklch(0.255 0.028 42); --lacquer: #6f2118;
+    --fill-l: 0.3; --text-l: 0.93; --sub-l: 0.8;
+}
+.quotes-page .jute-bg { opacity: 0.16; }
+.quotes-page.dark-mode .jute-bg { opacity: 0.07; }
+.quotes-page .container { padding-top: 0; }
+.quotes-page header { margin-bottom: 0; }
+.quotes-page ::selection { background: var(--gold); color: var(--on-gold); }
+.quotes-page :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.quotes-page [hidden] { display: none !important; }
+.quotes-page .material-symbols-outlined { font-size: 20px; }
+.quotes-page blockquote { white-space: pre-line; overflow-wrap: break-word; }
+.quotes button { font-family: var(--font-sans); cursor: pointer; }
+
+/* Stage */
+.q-stage {
+    margin: -106px calc(50% - 50vw) 0; min-height: min(86vh, 860px); padding: 150px 24px 88px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 40px;
+    background: #52150f url('../assets/decor/gold-clouds.jpg') center / cover; color: var(--cream); text-align: center;
+}
+.q-stage :focus-visible, .q-view :focus-visible { outline-color: var(--cream); }
+#featured { max-width: 920px; }
+#featured blockquote { font: 400 clamp(2rem, 4.5vw, 3.9rem)/1.16 var(--display); text-wrap: balance; }
+#featured.mid blockquote { font-size: clamp(1.75rem, 3.6vw, 3.1rem); line-height: 1.22; }
+#featured figcaption { margin-top: 24px; color: var(--gold); font: 400 1.125rem/1.4 var(--book); }
+#featured figcaption span { display: block; font-size: 0.9375rem; color: var(--cream); }
+.quotes .q-lead { margin-bottom: 24px; color: var(--cream); font: italic 400 1.125rem/1.5 var(--book); }
+.q-lead span { font-style: normal; color: var(--gold); white-space: nowrap; }
+#featured.in > * { animation: unroll 0.7s cubic-bezier(0.16, 1, 0.3, 1); }
+@keyframes unroll { from { clip-path: inset(0 50%); } to { clip-path: inset(0); } }
+.q-stage-tools { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.q-stage-tools button, #view-copy {
+    display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 20px; border: 1px solid var(--gold); border-radius: 8px;
+    background: var(--gold); color: var(--on-gold); font: 600 1rem/1 var(--font-sans); cursor: pointer;
+}
+.q-stage-tools button:hover { background: var(--cream); border-color: var(--cream); }
+.q-stage-tools .plain, #view-copy { background: var(--lacquer); color: var(--cream); }
+.q-stage-tools .plain:hover, #view-copy:hover { background: #7a261c; border-color: var(--cream); }
+
+/* Finding */
+.q-head { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 24px; margin: 64px 0 24px; }
+.q-head h1 { margin: 0; font: 400 clamp(2.75rem, 5vw, 4rem)/1 var(--display); letter-spacing: 0; text-transform: none; }
+.q-head p { margin-top: 8px; font-size: 1.0625rem; color: var(--soft); }
+.q-search { flex: 0 1 420px; display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 16px; background: var(--paper); border: 1px solid var(--rule); border-radius: 8px; color: var(--soft); }
+.q-search:focus-within { border-color: var(--ink); outline: 1px solid var(--ink); }
+.q-search input { flex: 1; min-width: 0; align-self: stretch; border: 0; outline: 0 !important; background: none; color: var(--ink); caret-color: var(--ink); font: 400 1rem/1.4 var(--font-sans); }
+.q-search input::placeholder { color: var(--soft); opacity: 1; }
+.q-finder { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 8px; margin-bottom: 16px; }
+.q-finder > span { padding-top: 10px; font: 400 1.0625rem/1.4 var(--book); color: var(--soft); }
+.q-filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.q-filters button:disabled { opacity: 0.45; cursor: default; border-color: var(--rule); }
+.q-filters button { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; background: var(--paper); border: 1px solid var(--rule); border-radius: 8px; color: var(--ink); font-size: 0.9375rem; font-weight: 500; white-space: nowrap; }
+.q-filters b { font-weight: 400; color: var(--soft); font-variant-numeric: tabular-nums; }
+.q-filters i { width: 14px; height: 14px; border-radius: 3px; background: oklch(0.66 calc(var(--c) * 1.9) var(--h)); }
+.q-filters button:hover { border-color: var(--ink); }
+.q-filters button[aria-pressed="true"] { background: var(--lacquer); border-color: var(--lacquer); color: var(--cream); }
+.q-filters button[aria-pressed="true"] b { color: var(--cream); }
+.q-status { display: flex; gap: 16px; margin: 16px 0 24px; color: var(--soft); font-size: 0.9375rem; }
+.q-status button { background: none; border: 0; color: var(--ink); font-size: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Wall. Columns without script; the script lays out the same columns so "more" never reshuffles them. */
+.q-wall { columns: 3 320px; column-gap: 20px; }
+.q-wall.laid { columns: auto; display: flex; align-items: flex-start; gap: 20px; }
+.q-col { flex: 1 1 0; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.q { --fill: oklch(var(--fill-l) var(--c) var(--h)); --text: oklch(var(--text-l) 0.04 var(--h)); --sub: oklch(var(--sub-l) 0.05 var(--h));
+    break-inside: avoid; margin-bottom: 20px; padding: 28px 28px 20px; border-radius: 8px; background: var(--fill); color: var(--text); cursor: pointer; transition: box-shadow 0.2s; }
+.laid .q { margin: 0; }
+.q:hover { box-shadow: 0 10px 24px -10px rgba(60, 20, 10, 0.45); }
+.q-own { --fill: var(--paper); --text: var(--ink); --sub: var(--soft); }
+.q.lacquer { --text: var(--cream); --sub: var(--gold); background: var(--lacquer) url('../assets/decor/gold-clouds.jpg') 50% 50% / 1400px; }
+.q blockquote { font: 400 1.0625rem/1.65 var(--book); }
+.q-own.mid blockquote { font-size: 1.1875rem; line-height: 1.55; }
+.q.short blockquote { font-size: 1.3125rem; line-height: 1.45; text-wrap: balance; }
+.q-own.short blockquote { font: 400 1.875rem/1.22 var(--display); }
+.q.long blockquote { font-size: 1rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 11; overflow: hidden; }
+.q-re { margin-bottom: 8px; color: var(--sub); font: italic 400 0.9375rem/1.4 var(--book); }
+.q figcaption { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; color: var(--sub); font-size: 0.9375rem; line-height: 1.35; }
+.q-by { font-weight: 600; color: inherit; text-decoration: none; }
+a.q-by:hover { text-decoration: underline; text-underline-offset: 3px; }
+.q-src { display: block; }
+.q-tools { display: flex; margin-right: -10px; }
+.q-tools button { display: grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: 8px; background: none; color: inherit; }
+.q-tools button:hover { background: color-mix(in oklab, currentColor 14%, transparent); }
+.q-tools :focus-visible, .q.lacquer :focus-visible { outline-color: currentColor; }
+.q.linked { outline: 2px solid var(--ink); outline-offset: 3px; }
+.q-empty { padding: 64px 24px; text-align: center; background: var(--paper); border-radius: 8px; }
+.q-more { display: block; margin: 40px auto 0; min-height: 50px; padding: 0 28px; background: var(--lacquer); border: 0; border-radius: 8px; color: var(--cream); font-size: 1rem; font-weight: 600; }
+.q-more:hover { background: #7a261c; }
+.q-credit { max-width: 62ch; margin: 64px auto; text-align: center; color: var(--soft); }
+.quotes-page .footer-style p, .quotes-page .footer-style a { color: var(--ink) !important; }
+
+/* One quote, full screen */
+.q-view { width: 100vw; height: 100dvh; max-width: none; max-height: none; padding: 24px; border: 0; background: #52150f url('../assets/decor/gold-clouds.jpg') center / cover; color: var(--cream); }
+.q-view[open] { display: grid; grid-template-columns: 56px minmax(0, 1fr) 56px; align-items: center; gap: 24px; }
+.q-view figure { max-width: 900px; max-height: calc(100dvh - 120px); margin: auto; padding: 8px; overflow: auto; text-align: center; scrollbar-width: thin; scrollbar-color: var(--gold) transparent; }
+.q-view blockquote { font: 400 clamp(1.9rem, 4vw, 3.5rem)/1.2 var(--display); text-wrap: balance; }
+.q-view .mid blockquote { font-size: clamp(1.5rem, 2.9vw, 2.4rem); line-height: 1.3; }
+.q-view .long blockquote { font: 400 clamp(1.0625rem, 1.6vw, 1.3rem)/1.7 var(--book); text-wrap: pretty; max-width: 62ch; margin: auto; }
+.q-view figcaption { margin: 24px 0; color: var(--gold); font: 400 1.125rem/1.4 var(--book); }
+.q-view figcaption span { display: block; color: var(--cream); font-size: 0.9375rem; }
+.q-round { display: grid; place-items: center; width: 52px; height: 52px; border: 1px solid var(--gold); border-radius: 8px; background: var(--lacquer); color: var(--cream); cursor: pointer; }
+.q-round:hover { background: #7a261c; }
+.q-close { position: fixed; top: 24px; right: 24px; z-index: 1; }
+
+@media (max-width: 760px) {
+    .q-stage { min-height: 92svh; padding: 190px 24px 150px; gap: 24px; }
+    .q-stage, .q-view { background-image: url('../assets/decor/gold-clouds-tall.jpg'); }
+    .q-head { margin-top: 40px; }
+    .q-finder { grid-template-columns: minmax(0, 1fr); gap: 4px; margin-bottom: 8px; }
+    .q-finder > span { padding: 0; }
+    .q-search { flex: 1 1 100%; }
+    .q-filters { flex-wrap: nowrap; overflow-x: auto; margin-inline: -24px; padding: 4px 24px 12px; scrollbar-width: thin; scrollbar-color: var(--rule) transparent; }
+    .q-tools button { width: 44px; height: 44px; }
+    .q-view[open] { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr auto; }
+    .q-view figure { grid-column: 1 / -1; grid-row: 1; max-height: calc(100dvh - 200px); }
+    #view-prev { grid-row: 2; justify-self: end; } #view-next { grid-row: 2; }
+}
+@media (prefers-reduced-motion: reduce) { #featured.in > * { animation: none; } .q { transition: none; } }
+@media print { .q-stage-tools, .q-filters, .q-search, .q-tools, .q-more, header, footer, .music-toggle { display: none !important; } }

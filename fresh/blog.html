@@ -26,6 +26,9 @@
 
     <link rel="stylesheet" href="style.css">
     <link
+        href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text&display=swap"
+        rel="stylesheet">
+    <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet"
@@ -110,6 +113,34 @@
                 <button id="reset-filters" class="reset-btn" type="button" hidden>Reset filters</button>
             </div>
         </section>
+
+        <!-- QUOTES BANNER (counts and quotes written by data/build-quotes.py) -->
+        <a class="quotes-banner" href="quotes.html">
+            <span class="quotes-banner-line" id="banner-line">Kindness is not a lie that hides a cruel truth. It is the strength that makes the truth bearable.</span>
+            <span class="quotes-banner-side">
+                <span class="quotes-banner-go">Visit quotes <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></span>
+                <span class="quotes-banner-count"><!-- counts -->61 I wrote, 94 I keep from others<!-- /counts --></span>
+            </span>
+        </a>
+        <!-- banner-quotes --><script type="application/json" id="banner-quotes">["I beg to differ. Kindness is not a lie that hides a cruel truth. It is the strength that makes the truth bearable.", "Life is a mystery you are not meant to solve but experience", "Literal translations often lose the punch, rhythm, and emotional weight of the original", "I am an insignificant being, but the experiences in my time here are significant", "We strip away the whole world to reach the peak, only to find the truth was in the bare feet we started with", "Help your friends in their need, help your foes when they bleed, and let time reveal where their loyalties lead.", "Give aid to a friend, give aid to a foe, and wait for the seasons to show what you sow.", "Keep your friends supplied, keep your enemies alive, and wait to see which ones survive.", "You cannot offer transparency to someone whose currency is secrecy", "Man is wolf to man, but man is also sanctuary to men", "Are you satisfied because you have lived a life or are you living your life seeking satisfaction", "You're fit to lead if you've never smiled on others' misfortune", "Your choice is your identity, rest is accumulated experience.", "I walk without a destination, yet I do not stop.", "Without desire, without fear, yet still onward.", "Untethered to purpose, devoted to the journey.", "Having abandoned the end, I continue the path.", "With nothing left to seek, I remain a seeker.", "Neither hoping nor despairing, I simply persist.", "Unburdened by ambition, guided by curiosity.", "I have no destination; only the road remains.", "Content to wander, compelled to understand.", "What you can do you do not do, what you cannot do you try to fix", "A fit body, a calm mind, and a loving family/home cannot be purchased, must be earned", "If you consume too much of what you love you destroy the very thing that you meant to love", "Creativity is about facing the self", "How much do you think you should contribute in a relationship, 100% from your side no 50-50, yet you can only try", "Any rock I pick up, I can claim to be the best, without ever knowing another one exists", "Time is a measure of rate at which our mind and body experience changes around us", "Show them respect they deserve or it weakens you", "I haven't fallen behind, I've just stopped running", "Tinkering to unbox my prime gift, i.e. life", "You are great at everything if you know where you belong", "You should always be looked down upon until you find someone who truly looks up to you", "You need to treasure every moment today for its value might surprise you tomorrow", "You only corrupt your own thoughts when you have awful thoughts for others", "You need to live on for there are lessons you haven't learnt yet", "The contentment of a righteous deed will tell you that you were right", "A birthday isn't just about growing older, it's about being wiser than yesteryear", "Acceptance in its omnipresent form is hard to achieve even for the wisest ones", "When you realise the futility in life, it's that time when you need to ponder why it isn't", "Why must we experience loss before we learn to cherish and value others without putting ourselves (our gains) first?"]</script><!-- /banner-quotes -->
+        <script>
+            // A different quote on every visit: walk a shuffled order, so none repeats until all have been shown.
+            (function () {
+                const all = JSON.parse(document.getElementById('banner-quotes').textContent);
+                let order = [], last = '';
+                try {
+                    const s = JSON.parse(localStorage.getItem('banner-quotes') || '{}');
+                    order = (s.order || []).filter(q => all.includes(q)); last = s.last || '';
+                } catch (e) {}
+                if (!order.length) {
+                    order = all.filter(q => q !== last);
+                    for (let i = order.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [order[i], order[j]] = [order[j], order[i]]; }
+                }
+                const line = order.pop();
+                document.getElementById('banner-line').textContent = line;
+                try { localStorage.setItem('banner-quotes', JSON.stringify({ order, last: line })); } catch (e) {}
+            })();
+        </script>
 
         <!-- BLOG GRID -->
         <section class="blog-grid" id="blog-grid">
