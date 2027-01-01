@@ -44,7 +44,7 @@
   "commitsPerYear": 847,
   "verifiedRecords": 52,
   "researchCount": 7,
-  "blogsCount": 32,
+  "blogsCount": 33,
   "certificatesCount": 12,
   "educationCount": 2,
   "achievementsCount": 9
@@ -1001,6 +1001,22 @@
 ];
 
   var _blogs     = [
+  {
+    "title": "Frieren Is Good. It Is Also Overrated.",
+    "sub": "ESSAY · Jan 1, 2027",
+    "href": "fresh/posts/frieren-good-but-overrated.html",
+    "cat": "blog",
+    "catLabel": "Essay",
+    "desc": "Why I rate Frieren an 8 and still call it overrated: how ratings really work, seven themes other anime explore further, and why criticism feels personal.",
+    "tags": [
+      "Essay",
+      "Anime",
+      "Psychology"
+    ],
+    "date": "Jan 1, 2027",
+    "readTime": "11 min read",
+    "badge": "ESSAY"
+  },
   {
     "title": "Thinking Clearly Inside Algorithm Driven Feeds",
     "sub": "ESSAY · Jan 1, 2027",
