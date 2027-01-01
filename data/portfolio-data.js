@@ -44,7 +44,7 @@
   "commitsPerYear": 847,
   "verifiedRecords": 52,
   "researchCount": 7,
-  "blogsCount": 31,
+  "blogsCount": 32,
   "certificatesCount": 12,
   "educationCount": 2,
   "achievementsCount": 9
@@ -1001,6 +1001,22 @@
 ];
 
   var _blogs     = [
+  {
+    "title": "Thinking Clearly Inside Algorithm Driven Feeds",
+    "sub": "ESSAY · Jan 1, 2027",
+    "href": "fresh/posts/thinking-clearly-inside-algorithm-driven-feeds.html",
+    "cat": "blog",
+    "catLabel": "Essay",
+    "desc": "How recommendation feeds shape the way we argue online, and a practical protocol for staying clear-headed and persuasive in 2027.",
+    "tags": [
+      "Essay",
+      "Psychology",
+      "Social Media"
+    ],
+    "date": "Jan 1, 2027",
+    "readTime": "4 min read",
+    "badge": "ESSAY"
+  },
   {
     "title": "Astrology as Ancient Data Science",
     "sub": "ESSAY · Nov 13, 2026",
